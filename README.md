@@ -14,14 +14,14 @@
 
 <img src="docs/images/hero.jpg" alt="The wallpaper Atelier sets in the session: folded titanium with a lime seam">
 
-Atelier turns a GeForce NOW game session into a Windows desktop with your own apps, files and settings. Open the Dock with the Windows key and press F6 to change the design.
+Atelier turns a GeForce NOW game session into a Windows desktop with your own apps, files and settings.
 
 <p align="center">
-  <img src="docs/images/dock.png" width="520" alt="Atelier Dock with search and pinned apps">
+  <img src="docs/images/desktop.png" width="520" alt="Atelier Desktop with search and pinned apps">
 </p>
 
 ## Community
 
-[Join us on Discord](https://discord.gg/Tj7XdGaysG) to get help with setup, share your desktop and suggest what we should build next. English and German are welcome.
+[Join us on Discord](https://discord.gg/Tj7XdGaysG) to get help with setup, share your desktop, Chill and suggest what we should build next.
 
 Atelier is an independent community project. NVIDIA does not develop, endorse or support it.
