@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/mralanbourne/atelier/releases/latest/download/Atelier.exe"><b>Download</b></a>
   &nbsp;·&nbsp;
-  <a href="docs/INDEX.md">Documentation</a>
+  <a href="https://discord.gg/Tj7XdGaysG"><b>Join the Atelier Discord</b></a>
   &nbsp;·&nbsp;
   <a href="https://atelier.foo.ng/">Website</a>
 </p>
@@ -17,7 +17,11 @@
 Atelier turns a GeForce NOW game session into a Windows desktop with your own apps, files and settings. Open the Dock with the Windows key and press F6 to change the design.
 
 <p align="center">
-  <img src="docs/images/dock.png" width="520" alt="The Dock above the taskbar: a panel of one dark colour with a fine lime line round it, a search on top, tiles with the names of the programs, the last tile “add” with a plus, and in the foot the Atelier mark and two round words, log and end session">
+  <img src="docs/images/dock.png" width="520" alt="Atelier Dock with search and pinned apps">
 </p>
 
-<p align="center"><sub>not made by nvidia, not affiliated with them, not supported by them &nbsp;·&nbsp; <a href="AGENTS.md">Contributor guide</a></sub></p>
+## Community
+
+[Join us on Discord](https://discord.gg/Tj7XdGaysG) to get help with setup, share your desktop and suggest what we should build next. English and German are welcome.
+
+Atelier is an independent community project. NVIDIA does not develop, endorse or support it.

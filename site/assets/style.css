@@ -283,3 +283,7 @@ dialog .screen img { animation:none }
   #guide { display:block }
   #guide .guide-text { padding-top:0; margin-top:40px }
 }
+
+.primary.discord { background: #505bd5; color: white }
+.primary.discord:hover, .primary.discord:focus-visible { background: #414cbf }
+footer a[href*="discord.gg"] { color: var(--accent) }
