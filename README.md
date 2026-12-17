@@ -27,3 +27,8 @@ Atelier turns a GeForce NOW game session into a Windows desktop with your own ap
 [Join us on Discord](https://discord.gg/Tj7XdGaysG) to get help with setup, share your desktop, Chill and suggest what we should build next.
 
 Atelier is an independent community project. NVIDIA does not develop, endorse or support it.
+
+## Full Transparency
+
+Huorong flagged Atelier.exe [in this Virustotal scan](https://www.virustotal.com/gui/file/41c68eb6f86481f534983efdb91d8c8a29d1cce69b8e81f880cb6f210e00594e).
+This is a false positive, 52 out of 53 Tests were positive, but you are welcome to check the .exe for yourself :)
