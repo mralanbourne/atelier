@@ -17,7 +17,7 @@
 Atelier turns a GeForce NOW game session into a Windows desktop with your own apps, files and settings.
 
 <p align="center">
-  <img src="docs/images/desktop.png" width="520" alt="Atelier Desktop with search and pinned apps">
+  <img src="docs/images/Desktop.png" width="520" alt="Atelier Desktop with search and pinned apps">
 </p>
 
 ## Community
