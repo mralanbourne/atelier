@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>atelier | your desktop in every session</title>
+  <meta name="description" content="atelier turns a GeForce NOW session into your own Windows desktop: your apps, your files, your settings. One exe, no installer.">
+  <meta name="theme-color" content="#060707">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="atelier | your desktop in every session">
+  <meta property="og:description" content="atelier turns a GeForce NOW session into your own Windows desktop: your apps, your files, your settings. One exe, no installer.">
+  <meta property="og:image" content="https://atelier.foo.ng/assets/desktop.webp?v=6">
+  <meta property="og:url" content="https://atelier.foo.ng/">
+  <link rel="canonical" href="https://atelier.foo.ng/">
+  <link rel="icon" href="assets/favicon.png?v=3">
+  <link rel="preload" href="assets/fonts/GeistMono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css?v=video1">
+</head>
+<body id="top">
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="assets/atelier.svg" width="36" height="36" alt="">atelier</a>
+    <nav aria-label="sections">
+      <a href="#apps">apps</a>
+      <a href="#guide">guide</a>
+      <a href="#shortcuts">shortcuts</a>
+    </nav>
+    <a class="get" href="https://github.com/mralanbourne/atelier/releases/latest/download/Atelier.exe">download <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="headline">
+    <div class="wrap intro">
+      <div class="art">
+        <div class="ridge" aria-hidden="true">
+          <picture><source media="(max-width: 800px)" srcset="assets/mobile.webp"><img src="assets/wallpaper.webp?v=3" width="2400" height="1350" fetchpriority="high" alt=""></picture>
+          <canvas class="silk"></canvas>
+          <svg class="trace" viewBox="0 0 1672 941" fill="none">
+            <path pathLength="100" d="M518 844 Q756 636 952 497 Q1093 391 1207 290 Q1229 267 1288 290"/>
+            <path pathLength="100" d="M1040 446 Q1150 261 1206 204 Q1222 193 1243 201 Q1320 234 1448 390"/>
+          </svg>
+        </div>
+        <div class="finish" role="group" aria-label="preview website colors" hidden>
+          <button type="button" aria-label="titanium" data-tone="titanium" aria-pressed="true"></button>
+          <button type="button" aria-label="frost" data-tone="frost" aria-pressed="false"></button>
+          <button type="button" aria-label="graphite" data-tone="graphite" aria-pressed="false"></button>
+          <span aria-live="polite">titanium</span>
+          <button type="button" class="pause" aria-label="pause animation" hidden><svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor"><path d="M3 2h3v12H3zm7 0h3v12h-3z"/></svg></button>
+        </div>
+        <a class="preview" href="assets/desktop.webp?v=6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg> view desktop</a>
+      </div>
+      <div class="pitch">
+        <h1 id="headline">your desktop,<br><span>every session<span class="dot">.</span></span></h1>
+        <p class="lead">Atelier turns a GeForce NOW game session into a Windows desktop with your own apps, files and settings.</p>
+        <div class="actions">
+          <a class="primary" href="https://github.com/mralanbourne/atelier/releases/latest/download/Atelier.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> download atelier.exe</a>
+          <button type="button" id="copy" aria-label="copy https://atelier.foo.ng">atelier.foo.ng <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg></button>
+          <span id="feedback" role="status"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="wrap strip" id="apps" aria-labelledby="inside">
+    <div class="sectionline">
+      <h2 class="label" id="inside">inside the dock</h2>
+      <button type="button" id="expand" hidden aria-controls="app-list" aria-expanded="false">show details +</button>
+    </div>
+    <ul class="icons">
+      <li><img src="assets/icons/AtelierSteam.webp" width="38" height="38" alt=""><span>steam</span></li>
+      <li><img src="assets/icons/zen.webp?v=6" width="38" height="38" alt=""><span>zen browser</span></li>
+      <li><img src="assets/icons/EdenExplorer.webp" width="38" height="38" alt=""><span>explorer</span></li>
+      <li><img src="assets/icons/Heroic.webp" width="38" height="38" alt=""><span>heroic</span></li>
+      <li><img src="assets/icons/CloudStore.webp" width="38" height="38" alt=""><span>cloudstore</span></li>
+      <li><img src="assets/icons/7zFM.webp" width="38" height="38" alt=""><span>7-zip</span></li>
+      <li><img src="assets/icons/notepad++.webp" width="38" height="38" alt=""><span>notepad++</span></li>
+      <li><img src="assets/icons/nvidiaProfileInspector.webp" width="38" height="38" alt=""><span>profile inspector</span></li>
+      <li><img src="assets/icons/Argus.webp" width="38" height="38" alt=""><span>system stats</span></li>
+      <li><img src="assets/icons/mpv.webp" width="38" height="38" alt=""><span>mpv</span></li>
+      <li><img src="assets/icons/qbittorrent.webp?v=6" width="38" height="38" alt=""><span>qbittorrent</span></li>
+    </ul>
+    <ul id="app-list">
+      <li><img src="assets/icons/AtelierSteam.webp" width="38" height="38" alt=""><div><h3>steam</h3><p>sign in to your steam library and launch your games.</p></div></li>
+      <li><img src="assets/icons/zen.webp?v=6" width="38" height="38" alt=""><div><h3>zen browser</h3><p>keep your bookmarks and browser profile between sessions.</p></div></li>
+      <li><img src="assets/icons/EdenExplorer.webp" width="38" height="38" alt=""><div><h3>explorer</h3><p>browse both drives and manage your downloads.</p></div></li>
+      <li><img src="assets/icons/Heroic.webp" width="38" height="38" alt=""><div><h3>heroic</h3><p>manage games from epic, gog and amazon.</p></div></li>
+      <li><img src="assets/icons/CloudStore.webp" width="38" height="38" alt=""><div><h3>cloudstore</h3><p>browse the store and install available games.</p></div></li>
+      <li><img src="assets/icons/7zFM.webp" width="38" height="38" alt=""><div><h3>7-zip</h3><p>create archives and unpack files.</p></div></li>
+      <li><img src="assets/icons/notepad++.webp" width="38" height="38" alt=""><div><h3>notepad++</h3><p>edit text files, settings and logs.</p></div></li>
+      <li><img src="assets/icons/nvidiaProfileInspector.webp" width="38" height="38" alt=""><div><h3>profile inspector</h3><p>adjust graphics settings for individual games.</p></div></li>
+      <li><img src="assets/icons/Argus.webp" width="38" height="38" alt=""><div><h3>system stats</h3><p>check memory, temperatures and running programs.</p></div></li>
+      <li><img src="assets/icons/mpv.webp" width="38" height="38" alt=""><div><h3>mpv</h3><p>open music and video files.</p></div></li>
+      <li><img src="assets/icons/qbittorrent.webp?v=6" width="38" height="38" alt=""><div><h3>qbittorrent</h3><p>download files using torrent or magnet links.</p></div></li>
+    </ul>
+  </section>
+
+  <section class="wrap split" id="guide">
+    <div>
+      <p class="label">01 / video</p>
+      <h2>Installation Guide</h2>
+      <div id="tutorial">
+        <img src="assets/desktop.webp?v=6" alt="" width="1920" height="1080" decoding="async" loading="lazy">
+        <p>video coming soon</p>
+      </div>
+      <a class="resource" id="watch" hidden>watch on YouTube ↗</a>
+    </div>
+    <div class="guide-text">
+      <ol>
+        <li><h3>check your provider</h3>
+          <p>this guide covers Performance and Ultimate memberships sold directly by NVIDIA. Atelier does not support Free accounts or GeForce NOW Alliance providers.</p>
+          <a class="resource" href="https://nvidia.custhelp.com/app/answers/detail/a_id/5023/">check your region and provider ↗</a></li>
+        <li><h3>choose your game storage</h3>
+          <p>keeping an installed game between sessions requires the paid Persistent Cloud Storage add-on. single-session storage clears when you leave.</p>
+          <a class="resource" href="https://www.nvidia.com/en-us/account/gfn/manage-storage/">manage storage at NVIDIA ↗</a>
+        </li>
+      </ol>
+      <details>
+        <summary>how do i change the design?</summary>
+        <p>open the Dock and press F6 or choose + → appearance. select Titanium, Frost or Graphite. choose animated wallpaper to pause or resume the wave. Vitrine 0.2.2 shares the same choice in the same Atelier folder.</p>
+      </details>
+      <details>
+        <summary>how do i bring my own game?</summary>
+        <p>if your game is portable, zip its folder on your PC. copy the archive into your session and use 7-Zip to extract it anywhere on <code>I:</code>. launch the game from the extracted folder.</p>
+        <p>for games that require anti-cheat, use the regular geforce now launch option.</p>
+      </details>
+      <details>
+        <summary>how do i end a session?</summary>
+        <p>save your work first. select end session in the dock or end on the taskbar. confirm within four seconds. closing the window only hides it.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="wrap split" id="shortcuts">
+    <div><p class="label">02 / keyboard &amp; mouse</p><h2>shortcuts</h2></div>
+    <dl>
+      <div><dt><kbd>F6</kbd></dt><dd>change the design in the open Dock</dd></div>
+      <div><dt><kbd>win</kbd> / <kbd>ctrl</kbd> <kbd>win</kbd></dt><dd>open or close the dock</dd></div>
+      <div><dt><kbd>↑</kbd> <kbd>↓</kbd> <kbd>enter</kbd></dt><dd>select and launch</dd></div>
+      <div><dt><kbd>esc</kbd></dt><dd>close the dock</dd></div>
+      <div><dt><kbd>backspace</kbd></dt><dd>remove the last character</dd></div>
+      <div><dt>drag</dt><dd>move a tile</dd></div>
+      <div><dt>right-click</dt><dd>pin, unpin or add to desktop</dd></div>
+      <div><dt><kbd>ctrl</kbd> <kbd>f4</kbd></dt><dd>close the current window</dd></div>
+      <div><dt><kbd>ctrl</kbd> <kbd>tab</kbd></dt><dd>switch windows</dd></div>
+      <div><dt><kbd>ctrl</kbd> <kbd>l</kbd></dt><dd>show the desktop</dd></div>
+      <div><dt><kbd>end</kbd> <kbd>end</kbd></dt><dd>press twice within four seconds to end the session</dd></div>
+    </dl>
+  </section>
+  <section class="wrap companion" aria-labelledby="library-title">
+    <img src="assets/vitrine.svg" width="84" height="84" alt="">
+    <div><p class="label">03 / companion app</p><h2 id="library-title">vitrine</h2></div>
+    <p>a local library for your games and saves. vitrine is in private testing and ships separately from atelier.</p>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/atelier.svg" width="36" height="36" alt="">atelier</a>
+    <div><h2>we love nvidia</h2><p>we built atelier because we enjoy geforce now. please use it responsibly. this independent fan project has no affiliation with or support from nvidia.</p></div>
+    <a href="#top">back to top ↑</a>
+  </div>
+</footer>
+<dialog aria-label="desktop preview">
+  <button type="button" aria-label="close preview">close ×</button>
+  <div class="screen" data-mode="dock">
+    <img class="backdrop" loading="lazy" src="assets/wallpaper.webp?v=3" alt="">
+    <img class="bar-image" loading="lazy" src="assets/bar.webp?v=6" alt="">
+    <img class="panel-image" loading="lazy" src="assets/dock.webp?v=6" alt="atelier desktop with the dock open">
+  </div>
+  <div class="modes" role="group" aria-label="preview desktop views">
+    <button type="button" aria-pressed="false" data-mode="setup">setup</button>
+    <button type="button" aria-pressed="true" data-mode="dock">dock</button>
+    <button type="button" aria-pressed="false" data-mode="search">search</button>
+    <button type="button" aria-pressed="false" data-mode="desktop">desktop</button>
+  </div>
+</dialog>
+<script src="assets/site.js?v=video1" defer></script>
+</body>
+</html>

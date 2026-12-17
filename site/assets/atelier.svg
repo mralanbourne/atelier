@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="560" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="titanium" gradientUnits="userSpaceOnUse" x1="25.0" y1="0" x2="93.0" y2="35">
+      <stop stop-color="#d8dce1"/><stop offset=".48" stop-color="#fff"/><stop offset="1" stop-color="#c1c6ce"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="">
+    <path fill="#939aa3" d="M40 14H60L98 86H76L50 35Z"/>
+    <path fill="url(#titanium)" d="M2 86L40 14H60L23 86Z"/>
+    <path fill="#bafa46" d="M33 86L50 53L59 70L50 86Z"/>
+  </g>
+</svg>
