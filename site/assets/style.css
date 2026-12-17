@@ -288,7 +288,12 @@ dialog .screen img { animation:none }
 .primary.discord:hover, .primary.discord:focus-visible { background: #414cbf }
 footer a[href*="discord.gg"] { color: var(--accent) }
 
+.file-checks > strong { color: var(--ink); font-size: 14px }
+.file-checks > p { margin: 0; font: 15px/1.45 Arial, sans-serif; color: #c3c5ca }
+.file-checks .checksum { color: #b7d4ff; text-decoration: underline; text-underline-offset: 3px }
 .pitch .file-checks {
+  width: min(390px, 100%);
+  grid-template-columns: minmax(0, 1fr);
   display: grid;
   gap: 8px;
   max-width: 100%;
@@ -302,7 +307,7 @@ footer a[href*="discord.gg"] { color: var(--accent) }
   flex-wrap: wrap;
   gap: 8px 14px;
   box-sizing: border-box;
-  width: min(352px, 100%);
+  width: 100%;
   padding: 8px 13px;
   border: 1px solid #39465f;
   border-radius: 10px;

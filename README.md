@@ -13,8 +13,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.virustotal.com/gui/file/41c68eb6f86481f534983efdb91d8c8a29d1cce69b8e81f880cb6f210e00594e"><strong>VirusTotal · Atelier.exe v0.37.0.85 · 1/58 flagged ↗</strong></a><br>
-  <sub>17 Dec 2026 · Open the live report for current results</sub>
+  <strong>Full transparency</strong><br>
+  You shouldn’t have to take our word for it. Huorong flagged Atelier.exe in this scan. We haven’t confirmed whether it’s a false positive.<br>
+  <a href="https://www.virustotal.com/gui/file/41c68eb6f86481f534983efdb91d8c8a29d1cce69b8e81f880cb6f210e00594e"><strong>VirusTotal · Atelier.exe v0.37.0.85 · 1/53 flagged ↗</strong></a><br>
+  <sub>17 Dec 2026 · <a href="https://github.com/mralanbourne/atelier/releases/download/v0.37.0.85/Atelier.exe.sha256">Download SHA-256 for v0.37.0.85</a></sub>
 </p>
 
 <img src="docs/images/hero.jpg" alt="The wallpaper Atelier sets in the session: folded titanium with a lime seam">
