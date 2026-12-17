@@ -9,7 +9,12 @@
   &nbsp;·&nbsp;
   <a href="https://discord.gg/Tj7XdGaysG"><b>Join the Atelier Discord</b></a>
   &nbsp;·&nbsp;
-  <a href="https://atelier.foo.ng/"><b>Website</a>
+  <a href="https://atelier.foo.ng/"><b>Website</b></a>
+</p>
+
+<p align="center">
+  <a href="scan/README.md"><img src="scan/badge.svg" width="352" alt="ClamAV scan of Atelier.exe"></a><br>
+  <a href="scan/README.md"><strong>View virus scan and SHA-256 ↗</strong></a>
 </p>
 
 <img src="docs/images/hero.jpg" alt="The wallpaper Atelier sets in the session: folded titanium with a lime seam">

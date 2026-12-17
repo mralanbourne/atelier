@@ -287,3 +287,19 @@ dialog .screen img { animation:none }
 .primary.discord { background: #505bd5; color: white }
 .primary.discord:hover, .primary.discord:focus-visible { background: #414cbf }
 footer a[href*="discord.gg"] { color: var(--accent) }
+
+.pitch .scan-report {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  max-width: 100%;
+  margin-top: 16px;
+  font: 500 12px/1.5 var(--mono);
+  color: #d7dbe0;
+}
+.scan-report img { width: min(352px, 100%); height: auto }
+.scan-report:is(:hover, :focus-visible) span { color: var(--accent); text-decoration: underline }
+@media (max-width: 850px) {
+  .pitch .scan-report { justify-content: center; flex-direction: column }
+}
