@@ -8,9 +8,6 @@ on:
     paths: ["site/**", ".github/workflows/pages.yml"]
     # The initial deployment also runs manually.
   workflow_dispatch:
-  workflow_run:
-    workflows: ["Atelier.exe malware scan"]
-    types: [completed]
 
 permissions:
   contents: read
@@ -29,8 +26,6 @@ jobs:
         with:
           ref: master
           persist-credentials: false
-      - run: |
-          if [ -f scan/badge.svg ]; then cp scan/badge.svg site/assets/scan.svg; fi
 
       - uses: actions/upload-pages-artifact@v5
         with:

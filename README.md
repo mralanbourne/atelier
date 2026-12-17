@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  <a href="scan/README.md"><img src="scan/badge.svg" width="352" alt="ClamAV scan of Atelier.exe"></a><br>
-  <a href="scan/README.md"><strong>View virus scan and SHA-256 ↗</strong></a>
+  <a href="https://www.virustotal.com/gui/file/41c68eb6f86481f534983efdb91d8c8a29d1cce69b8e81f880cb6f210e00594e"><strong>VirusTotal · Atelier.exe v0.37.0.85 · 1/58 flagged ↗</strong></a><br>
+  <sub>17 Dec 2026 · Open the live report for current results</sub>
 </p>
 
 <img src="docs/images/hero.jpg" alt="The wallpaper Atelier sets in the session: folded titanium with a lime seam">
