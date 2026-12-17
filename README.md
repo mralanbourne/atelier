@@ -9,7 +9,7 @@
   &nbsp;·&nbsp;
   <a href="https://discord.gg/Tj7XdGaysG"><b>Join the Atelier Discord</b></a>
   &nbsp;·&nbsp;
-  <a href="https://atelier.foo.ng/">Website</a>
+  <a href="https://atelier.foo.ng/"><b>Website</a>
 </p>
 
 <img src="docs/images/hero.jpg" alt="The wallpaper Atelier sets in the session: folded titanium with a lime seam">
