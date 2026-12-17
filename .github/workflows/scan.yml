@@ -48,6 +48,14 @@ jobs:
           test "$(stat -c %s Atelier.exe)" -lt 1073741824
           rc=0
           clamscan --max-filesize=1024M --max-scansize=2048M --max-scantime=600000 --alert-exceeds-max=yes Atelier.exe 2>&1 | tee log || rc=$?
+          {
+            echo '### ClamAV scan of Atelier.exe'
+            echo
+            echo '~~~'
+            clamscan --version
+            grep -E '^(Known viruses|Engine version|Scanned files|Infected files|Data scanned|Data read|Time|Start Date|End Date):' log || true
+            echo '~~~'
+          } >> "$GITHUB_STEP_SUMMARY"
           if [[ $rc == 0 ]] && grep -qx 'Atelier.exe: OK' log && grep -Eq '^Scanned files: [1-9]' log && ! grep -Eiq 'warning|error|skipped' log; then
             echo 'result=clear' >> "$GITHUB_OUTPUT"
           elif [[ $rc == 1 ]]; then
@@ -55,3 +63,30 @@ jobs:
           else
             exit 2
           fi
+  report:
+    needs: scan
+    if: always() && !cancelled() && needs.scan.outputs.sha != '' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: master
+      - name: Record the result for this release only
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.scan.outputs.tag }}
+          SHA: ${{ needs.scan.outputs.sha }}
+          RESULT: ${{ needs.scan.outputs.result }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/releases/latest" | jq -e --arg tag "$TAG" --arg digest "sha256:$SHA" \
+            '.tag_name==$tag and any(.assets[]; .name=="Atelier.exe" and .digest==$digest)' >/dev/null
+          python3 .github/report.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add scan/README.md scan/badge.svg
+          git commit -m "Record ClamAV result for $TAG"
+          git push origin HEAD:master
+          test "$RESULT" = clear
