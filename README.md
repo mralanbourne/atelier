@@ -5,7 +5,7 @@
 <h2 align="center"><a href="https://atelier.foo.ng/#guide">▶ Installation Guide</a></h2>
 <p align="center"><strong>Your desktop, in every GeForce NOW session.</strong></p>
 <p align="center">
-  <a href="https://github.com/mralanbourne/atelier/releases/latest/download/Atelier.exe"><b>Download</b></a>
+  <a href="https://atelier.foo.ng"><b>Download</b></a>
   &nbsp;·&nbsp;
   <a href="https://discord.gg/Tj7XdGaysG"><b>Join the Atelier Discord</b></a>
   &nbsp;·&nbsp;
