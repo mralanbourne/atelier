@@ -13,10 +13,20 @@
 </p>
 
 > [!TIP]
-> **Red “Restrictions” message when choosing a file or folder?**
-> You haven’t broken Atelier. Windows reports a blocked operation, but in our sessions the normal picker still opens after **OK**.
-> Check the full path in **Atelier Explorer** for a location you can access. For a program, enter the full path including the `.exe` in **File name**. For a folder, enter only the folder path in **Folder name** or **Path**. Confirm with **Open**, **Select Folder** or **OK**.
-> [See both dialogs in the Installation Guide](https://atelier.foo.ng/#file-picker)
+> **Seeing this “Restrictions” warning?** Click **OK**. The picker may still open.
+>
+> <a href="site/assets/restrictions.png"><img src="site/assets/restrictions.png" alt="Windows Restrictions warning" width="440"></a>
+>
+> Check your actual path in **Atelier Explorer**. Examples for accessible files and folders on `I:`
+>
+> * **File name** → `I:\Apps\MyApp\MyApp.exe`
+> * **Folder name / Path** → `I:\Apps\MyApp`
+>
+> Enter your path at the bottom and select **Open** or **OK**.
+>
+> <a href="site/assets/file-picker.png"><img src="site/assets/file-picker.png" alt="Windows picker with File name at the bottom" width="260"></a>
+>
+> [See the guide](https://atelier.foo.ng/#file-picker)
 
 <p align="center">
 <img src="docs/images/hero.jpg" alt="The wallpaper Atelier sets in the session: folded titanium with a lime seam">

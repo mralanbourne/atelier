@@ -14,7 +14,7 @@
   <link rel="canonical" href="https://atelier.foo.ng/">
   <link rel="icon" href="assets/favicon.png?v=3">
   <link rel="preload" href="assets/fonts/GeistMono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/style.css?v=picker1">
+  <link rel="stylesheet" href="assets/style.css?v=picker2">
 </head>
 <body id="top">
 <header>
@@ -104,18 +104,15 @@
       </div>
       <a class="resource" id="watch" hidden>watch on YouTube ↗</a>
       <aside id="file-picker" aria-labelledby="picker-title">
-        <h3 id="picker-title">Seeing a red “Restrictions” message?</h3>
-        <p>You haven’t broken Atelier. Windows reports that it stopped an operation in the session. In our sessions, choosing <strong>OK</strong> closes the warning and the normal file picker still opens.</p>
-        <p>For a file or folder you can access, check the full path in <strong>Atelier Explorer</strong>. Enter it in the field at the bottom of the picker.</p>
+        <h3 id="picker-title">Seeing this “Restrictions” warning?</h3>
+        <a class="picker-shot" href="assets/restrictions.png"><img src="assets/restrictions.png" width="1080" height="277" loading="lazy" decoding="async" alt="Windows Restrictions warning with the OK button"></a>
+        <p>Click <strong>OK</strong>. The picker may still open. Use <strong>Atelier Explorer</strong> to check your actual path for an accessible file or folder.</p>
         <dl>
-          <dt>Program</dt><dd>In <strong>File name</strong>, include the program’s name and <code>.exe</code> extension.</dd>
-          <dt>Folder</dt><dd>In <strong>Folder name</strong> or <strong>Path</strong>, enter just the folder path.</dd>
+          <dt>File name</dt><dd><code>I:\Apps\MyApp\MyApp.exe</code></dd>
+          <dt>Folder name / Path</dt><dd><code>I:\Apps\MyApp</code></dd>
         </dl>
-        <p>Confirm with <strong>Open</strong>, <strong>Select Folder</strong> or <strong>OK</strong>, depending on the app.</p>
-        <div class="picker-shots">
-          <a href="assets/restrictions.png"><img src="assets/restrictions.png" width="1080" height="277" loading="lazy" decoding="async" alt="Windows Restrictions warning with the OK button">1. Warning ↗</a>
-          <a href="assets/file-picker.png"><img src="assets/file-picker.png" width="1173" height="907" loading="lazy" decoding="async" alt="Windows Open dialog showing File name at the bottom above Open">2. File picker ↗</a>
-        </div>
+        <p>These are examples. Enter your path at the bottom, then select <strong>Open</strong> or <strong>OK</strong>.</p>
+        <a class="picker-shot" href="assets/file-picker.png"><img src="assets/file-picker.png" width="1173" height="907" loading="lazy" decoding="async" alt="File name field at the bottom of the Windows Open dialog">View the file picker ↗</a>
       </aside>
     </div>
     <div class="guide-text">
