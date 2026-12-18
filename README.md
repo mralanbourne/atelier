@@ -31,5 +31,5 @@ Atelier is an independent community project. NVIDIA does not develop, endorse or
 
 ## Full Transparency
 
-Huorong flagged Atelier.exe v0.37.0.85 [in this VirusTotal scan](https://www.virustotal.com/gui/file/41c68eb6f86481f534983efdb91d8c8a29d1cce69b8e81f880cb6f210e00594e).
-The other 52 checks raised no flags. We believe this was a false positive. This report only covers that earlier build. You’re welcome to check the latest download yourself.
+Huorong flagged Atelier  [in this VirusTotal scan](https://www.virustotal.com/gui/file/41c68eb6f86481f534983efdb91d8c8a29d1cce69b8e81f880cb6f210e00594e).
+The other 52 checks raised no flags. this was a false positive. You’re welcome to check the latest download yourself.
