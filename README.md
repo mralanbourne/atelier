@@ -12,6 +12,12 @@
   <a href="https://atelier.foo.ng/"><b>Website</b></a>
 </p>
 
+> [!TIP]
+> **Red “Restrictions” message when choosing a file or folder?**
+> You haven’t broken Atelier. Windows reports a blocked operation, but in our sessions the normal picker still opens after **OK**.
+> Check the full path in **Atelier Explorer** for a location you can access. For a program, enter the full path including the `.exe` in **File name**. For a folder, enter only the folder path in **Folder name** or **Path**. Confirm with **Open**, **Select Folder** or **OK**.
+> [See both dialogs in the Installation Guide](https://atelier.foo.ng/#file-picker)
+
 <p align="center">
 <img src="docs/images/hero.jpg" alt="The wallpaper Atelier sets in the session: folded titanium with a lime seam">
 </p>
