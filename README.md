@@ -13,7 +13,7 @@
 </p>
 
 > [!TIP]
-> **Seeing this “Restrictions” warning?** Click **OK**. The picker may still open.
+> **Seeing this “Restrictions” warning?** Click **OK**. The picker will still open.
 >
 > <a href="site/assets/restrictions.png"><img src="site/assets/restrictions.png" alt="Windows Restrictions warning" width="440"></a>
 >
