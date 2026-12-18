@@ -44,8 +44,3 @@ Atelier turns a GeForce NOW game session into a Windows desktop with your own ap
 [Join us on Discord](https://discord.gg/Tj7XdGaysG) to get help with setup, share your desktop, Chill and suggest what we should build next.
 
 Atelier is an independent community project. NVIDIA does not develop, endorse or support it.
-
-**Live session count**
-
-When diagnostic sharing is on, Atelier counts active desktops by default. Every three minutes, the taskbar sends an encrypted timestamp and a random ID that changes with each session through ntfy.sh. The relay can see your IP address. This signal contains no account name, file paths or game titles. A session counts as active for seven minutes after its last signal. The developer dashboard keeps minute totals for 30 days. Right-click **Log** on the Atelier taskbar to turn live counting off for this and future sessions. This switch does not change diagnostic log sharing.
-
