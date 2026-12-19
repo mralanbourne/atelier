@@ -17,7 +17,9 @@
 >
 > **When you end the session, NVIDIA clears the temporary drive.** You lose Atelier, installed games, files, settings and saves stored only there. Saves already synced to Steam Cloud stay available.
 >
-> **Want to keep your setup?** Choose NVIDIA’s paid [Persistent Cloud Storage add-on](https://www.nvidia.com/en-us/account/gfn/manage-storage/) to keep installations and files on `I:` between sessions.
+> **Want to keep your setup?** NVIDIA’s paid **Persistent Cloud Storage** add-on keeps installations and files on `I:` between sessions. **The plan you choose sets the capacity of your `I:` drive in Atelier.**
+>
+> **[Buy or manage Persistent Cloud Storage at NVIDIA ↗](https://www.nvidia.com/en-us/account/gfn/manage-storage/)**
 
 > [!TIP]
 > **Seeing this “Restrictions” warning?** Click **OK**. The picker will still open.
