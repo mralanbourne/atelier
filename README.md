@@ -12,6 +12,13 @@
   <a href="https://atelier.foo.ng/"><b>Website</b></a>
 </p>
 
+> [!IMPORTANT]
+> **You can try Atelier without buying extra storage.** GeForce NOW **Performance** and **Ultimate** memberships directly from NVIDIA [include 100 GB for one session](https://www.nvidia.com/en-us/geforce-now/faq/). Atelier is free. GeForce NOW Free and Alliance plans aren’t supported.
+>
+> **When you end the session, NVIDIA clears the temporary drive.** You lose Atelier, installed games, files, settings and saves stored only there. Saves already synced to Steam Cloud stay available.
+>
+> **Want to keep your setup?** Choose NVIDIA’s paid [Persistent Cloud Storage add-on](https://www.nvidia.com/en-us/account/gfn/manage-storage/) to keep installations and files on `I:` between sessions.
+
 > [!TIP]
 > **Seeing this “Restrictions” warning?** Click **OK**. The picker will still open.
 >
