@@ -48,6 +48,12 @@ Atelier turns a GeForce NOW game session into a Windows desktop with your own ap
   <img src="docs/images/Desktop.png" width="520" alt="Atelier Desktop with search and pinned apps">
 </p>
 
+## Pin files and folders
+
+Drag items from EdenExplorer onto the taskbar. To pin to the Dock, hold them over the Atelier logo for half a second, then drop inside the panel. Your originals stay where they are.
+
+**Ctrl + Shift** with **F7** toggles the Dock, **F8** shows or hides the desktop, **F9** switches windows and **F10** closes the active window. Tap and release all three keys. [All shortcuts](https://atelier.foo.ng/#shortcuts)
+
 ## Community
 
 [Join us on Discord](https://discord.gg/Tj7XdGaysG) to get help with setup, share your desktop, Chill and suggest what we should build next.
