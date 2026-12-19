@@ -12,15 +12,6 @@
   <a href="https://atelier.foo.ng/"><b>Website</b></a>
 </p>
 
-> [!IMPORTANT]
-> **You can try Atelier without buying extra storage.** GeForce NOW **Performance** and **Ultimate** memberships directly from NVIDIA [include 100 GB for one session](https://www.nvidia.com/en-us/geforce-now/faq/). Atelier is free. GeForce NOW Free and Alliance plans aren’t supported.
->
-> **When you end the session, NVIDIA clears the temporary drive.** You lose Atelier, installed games, files, settings and saves stored only there. Saves already synced to Steam Cloud stay available.
->
-> **Want to keep your setup?** NVIDIA’s paid **Persistent Cloud Storage** add-on keeps installations and files on `I:` between sessions. **The plan you choose sets the capacity of your `I:` drive in Atelier.**
->
-> **[Buy or manage Persistent Cloud Storage at NVIDIA ↗](https://www.nvidia.com/en-us/account/gfn/manage-storage/)**
-
 > [!TIP]
 > **Seeing this “Restrictions” warning?** Click **OK**. The picker will still open.
 >
@@ -48,23 +39,13 @@ Atelier turns a GeForce NOW game session into a Windows desktop with your own ap
   <img src="docs/images/Desktop.png" width="520" alt="Atelier Desktop with search and pinned apps">
 </p>
 
-## Pin files and folders
-
-Drag items from EdenExplorer onto the taskbar. To pin to the Dock, hold them over the Atelier logo for half a second, then drop inside the panel. Your originals stay where they are.
-
-Use **left Alt** and the number row above the letters. Tap and release both keys.
-
-| Shortcut | Action |
-| --- | --- |
-| **Alt + 1** | Toggle the Dock |
-| **Alt + 2** | Show or hide the desktop |
-| **Alt + 3** | Switch windows |
-| **Alt + 4** | Close the active window |
-
-[All shortcuts](https://atelier.foo.ng/#shortcuts)
-
 ## Community
 
 [Join us on Discord](https://discord.gg/Tj7XdGaysG) to get help with setup, share your desktop, Chill and suggest what we should build next.
 
 Atelier is an independent community project. NVIDIA does not develop, endorse or support it.
+
+**Live session count**
+
+When diagnostic sharing is on, Atelier counts active desktops by default. Every three minutes, the taskbar sends an encrypted timestamp and a random ID that changes with each session through ntfy.sh. The relay can see your IP address. This signal contains no account name, file paths or game titles. A session counts as active for seven minutes after its last signal. The developer dashboard keeps minute totals for 30 days. Right-click **Log** on the Atelier taskbar to turn live counting off for this and future sessions. This switch does not change diagnostic log sharing.
+

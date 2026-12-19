@@ -14,7 +14,7 @@
   <link rel="canonical" href="https://atelier.foo.ng/">
   <link rel="icon" href="assets/favicon.png?v=3">
   <link rel="preload" href="assets/fonts/GeistMono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/style.css?v=keys2">
+  <link rel="stylesheet" href="assets/style.css?v=vt2">
 </head>
 <body id="top">
 <header>
@@ -58,6 +58,15 @@
           <button type="button" id="copy" aria-label="copy https://atelier.foo.ng">atelier.foo.ng <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg></button>
           <span id="feedback" role="status"></span>
         </div>
+        <div class="file-checks">
+          <strong>Full transparency</strong>
+          <p>Huorong flagged Atelier.exe v0.37.0.85. The other 52 checks raised no flags. We believe this was a false positive. This report only covers that earlier build. You’re welcome to check the latest download yourself.</p>
+          <a class="vt-report" href="https://www.virustotal.com/gui/file/41c68eb6f86481f534983efdb91d8c8a29d1cce69b8e81f880cb6f210e00594e" rel="noopener noreferrer" target="_blank">
+            <strong>VirusTotal</strong> <span>v0.37.0.85</span> <b>1/53 flagged ↗</b>
+            <small>17 Dec 2026 · Open live report</small>
+          </a>
+          <a class="checksum" href="https://github.com/mralanbourne/atelier/releases/download/v0.37.0.85/Atelier.exe.sha256">Download SHA-256 for v0.37.0.85 ↓</a>
+        </div>
       </div>
     </div>
   </section>
@@ -98,38 +107,20 @@
     <div>
       <p class="label">01 / video</p>
       <h2>Installation Guide</h2>
-      <aside class="storage-note" aria-labelledby="storage-title">
-        <h3 id="storage-title">Try Atelier without buying extra storage</h3>
-        <p>Already on <strong>GeForce NOW Performance or Ultimate</strong> directly with NVIDIA? You can try Atelier with the <strong>100 GB</strong> included for one session.</p>
-        <p><strong>When you end the session, NVIDIA clears the temporary drive.</strong> You lose Atelier, installed games, files, settings and saves stored only there. Saves already synced to Steam Cloud stay available.</p>
-        <p><strong>Want to keep your setup?</strong> NVIDIA’s paid Persistent Cloud Storage add-on keeps installations and files on <code>I:</code> between sessions. <strong>The plan you choose sets the capacity of your <code>I:</code> drive in Atelier.</strong></p>
-        <a class="resource" href="https://www.nvidia.com/en-us/account/gfn/manage-storage/">Buy or manage Persistent Cloud Storage at NVIDIA ↗</a>
-      </aside>
       <div id="tutorial">
         <img src="assets/desktop.webp?v=6" alt="" width="1920" height="1080" decoding="async" loading="lazy">
         <p>video coming soon</p>
       </div>
       <a class="resource" id="watch" hidden>watch on YouTube ↗</a>
-      <aside id="file-picker" aria-labelledby="picker-title">
-        <h3 id="picker-title">Seeing this “Restrictions” warning?</h3>
-        <a class="picker-shot" href="assets/restrictions.png"><img src="assets/restrictions.png" width="1080" height="277" loading="lazy" decoding="async" alt="Windows Restrictions warning with the OK button"></a>
-        <p>Click <strong>OK</strong>. The picker will still open. Use <strong>Atelier Explorer</strong> to check your actual path for an accessible file or folder and put it in there.</p>
-        <dl>
-          <dt>File name</dt><dd><code>I:\Apps\MyApp\MyApp.exe</code></dd>
-          <dt>Folder name / Path</dt><dd><code>I:\Apps\MyApp</code></dd>
-        </dl>
-        <p>These are examples. Enter your path at the bottom, then select <strong>Open</strong> or <strong>OK</strong>.</p>
-        <a class="picker-shot" href="assets/file-picker.png"><img src="assets/file-picker.png" width="1173" height="907" loading="lazy" decoding="async" alt="File name field at the bottom of the Windows Open dialog">View the file picker ↗</a>
-      </aside>
     </div>
     <div class="guide-text">
       <ol>
         <li><h3>check your provider</h3>
           <p>this guide covers Performance and Ultimate memberships sold directly by NVIDIA. Atelier does not support Free accounts or GeForce NOW Alliance providers.</p>
           <a class="resource" href="https://nvidia.custhelp.com/app/answers/detail/a_id/5023/">check your region and provider ↗</a></li>
-        <li><h3>how much space will I have?</h3>
-          <p>Your <code>I:</code> drive lives on GeForce NOW. Choose a storage tier big enough for Atelier, your games and their updates. Free space on your PC or Google Drive doesn’t add to it.</p>
-          <a class="resource" href="https://www.nvidia.com/en-us/account/gfn/manage-storage/">compare storage plans at NVIDIA ↗</a>
+        <li><h3>choose your game storage</h3>
+          <p>keeping an installed game between sessions requires the paid Persistent Cloud Storage add-on. single-session storage clears when you leave.</p>
+          <a class="resource" href="https://www.nvidia.com/en-us/account/gfn/manage-storage/">manage storage at NVIDIA ↗</a>
         </li>
       </ol>
       <details>
@@ -148,52 +139,24 @@
     </div>
   </section>
 
-  <section class="wrap shortcuts" id="shortcuts" aria-labelledby="shortcuts-title">
-    <p class="label">02 / keyboard &amp; mouse</p>
-    <div class="key-heading">
-      <h2 id="shortcuts-title">shortcuts</h2>
-      <p>Use left Alt and the top number row.</p>
-    </div>
-    <ul class="key-strip">
-      <li>
-        <span><kbd>Alt</kbd> + <kbd>1</kbd></span>
-        <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>toggle Dock</h3>
-      </li>
-      <li>
-        <span><kbd>Alt</kbd> + <kbd>2</kbd></span>
-        <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M12 17v4M8 21h8"/></svg>show desktop</h3>
-      </li>
-      <li>
-        <span><kbd>Alt</kbd> + <kbd>3</kbd></span>
-        <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="8" width="14" height="12" rx="2"/><path d="M7 5V4a1 1 0 0 1 1-1h12a2 2 0 0 1 2 2v10a1 1 0 0 1-1 1h-2"/></svg>switch windows</h3>
-      </li>
-      <li>
-        <span><kbd>Alt</kbd> + <kbd>4</kbd></span>
-        <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m9 9 6 6m0-6-6 6"/></svg>close window</h3>
-      </li>
-    </ul>
-    <div class="key-more">
-      <details>
-        <summary>Dock controls</summary>
-        <dl>
-          <div><dt>change theme</dt><dd><kbd>F6</kbd></dd></div>
-          <div><dt>select a tile</dt><dd><kbd>←</kbd> <kbd>↑</kbd> <kbd>↓</kbd> <kbd>→</kbd></dd></div>
-          <div><dt>open selection</dt><dd><kbd>Enter</kbd></dd></div>
-          <div><dt>delete last character</dt><dd><kbd>Backspace</kbd></dd></div>
-          <div><dt>close menu or Dock</dt><dd><kbd>Esc</kbd></dd></div>
-        </dl>
-      </details>
-      <details>
-        <summary>mouse actions</summary>
-        <dl>
-          <div><dt>pin to taskbar</dt><dd>Drag files or folders from EdenExplorer onto the bar.</dd></div>
-          <div><dt>pin to Dock</dt><dd>Hover over the Atelier logo for half a second while dragging, then drop inside the Dock.</dd></div>
-          <div><dt>add to desktop</dt><dd>Right-click an item in EdenExplorer and choose Atelier → Create desktop shortcut.</dd></div>
-          <div><dt>move or unpin</dt><dd>Drag a tile to reorder it. Right-click a custom pin to remove it.</dd></div>
-          <div><dt>end session</dt><dd>Save your work, then click End twice within four seconds.</dd></div>
-        </dl>
-      </details>
-    </div>
+  <section class="wrap split" id="shortcuts">
+    <div><p class="label">02 / keyboard &amp; mouse</p><h2>shortcuts</h2></div>
+    <dl>
+      <div><dt><kbd>win</kbd> <kbd>space</kbd></dt><dd>open the dock and search</dd></div>
+      <div><dt><kbd>win</kbd> <kbd>e</kbd></dt><dd>open the explorer</dd></div>
+      <div><dt><kbd>win</kbd> <kbd>d</kbd></dt><dd>show the desktop, press again to bring the windows back</dd></div>
+      <div><dt><kbd>win</kbd> <kbd>tab</kbd></dt><dd>switch windows</dd></div>
+      <div><dt><kbd>win</kbd> <kbd>↑</kbd> / <kbd>↓</kbd></dt><dd>maximize or minimize the window</dd></div>
+      <div><dt><kbd>win</kbd> <kbd>q</kbd></dt><dd>close the window</dd></div>
+      <div><dt><kbd>alt</kbd> <kbd>1</kbd>–<kbd>4</kbd></dt><dd>if the win key does not reach the stream: dock, desktop, switch, close</dd></div>
+      <div><dt>double-click / <kbd>enter</kbd></dt><dd>open an icon on the desktop</dd></div>
+      <div><dt>drag</dt><dd>move icons, drop them into a folder, or onto the taskbar or the dock to pin them</dd></div>
+      <div><dt>right-click</dt><dd>menu of an icon, of the desktop or of a window on the taskbar</dd></div>
+      <div><dt><kbd>f2</kbd> / <kbd>del</kbd></dt><dd>rename or delete on the desktop</dd></div>
+      <div><dt><kbd>ctrl</kbd> <kbd>c</kbd> <kbd>x</kbd> <kbd>v</kbd> <kbd>a</kbd></dt><dd>copy, cut, paste, select all on the desktop</dd></div>
+      <div><dt><kbd>esc</kbd></dt><dd>close the dock</dd></div>
+      <div><dt>end, twice</dt><dd>press end on the taskbar twice within four seconds to end the session</dd></div>
+    </dl>
   </section>
   <section class="wrap companion" aria-labelledby="library-title">
     <img src="assets/vitrine.svg" width="84" height="84" alt="">
