@@ -343,3 +343,47 @@ footer a[href*="discord.gg"] { color: var(--accent) }
   #file-picker dl { grid-template-columns:1fr; gap:4px }
   #file-picker dd + dt { margin-top:8px }
 }
+
+/* Shortcut reference */
+.shortcuts { border-top: 1px solid var(--line); padding-block: clamp(48px,6vw,88px) }
+.shortcuts .label, .key-strip svg, .key-more summary::after { color: var(--accent) }
+.key-heading { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:12px 32px; margin:14px 0 32px }
+.key-heading h2 { font-size:clamp(42px,4vw,62px); line-height:1.1; letter-spacing:-.065em }
+.key-heading p { color:var(--soft); text-wrap:pretty }
+.key-strip { display:grid; grid-template-columns:repeat(4,1fr); background:linear-gradient(#141619,#0c0d0f); border:1px solid var(--line); border-radius:20px; padding:32px 0 }
+.key-strip li { display:grid; justify-items:center; gap:22px }
+.key-strip li + li { border-left:1px solid var(--line) }
+.key-strip span { display:flex; align-items:center; gap:12px; color:var(--dim); font:18px var(--mono) }
+.key-strip kbd { display:grid; place-items:center; height:48px; min-width:48px; padding:0 15px; border-radius:10px; background:linear-gradient(#303238,#202126); border:1px solid #47494f; box-shadow:0 3px #36383e,0 6px 9px #0007; color:var(--ink); font-weight:500 }
+.key-strip kbd:last-child { background:var(--accent); color:#101306; border-color:#ffffff30; box-shadow:0 3px color-mix(in srgb,var(--accent) 56%,black),0 6px 10px #0007 }
+.key-strip h3 { display:flex; align-items:center; gap:10px; font-size:clamp(17px,1.5vw,21px) }
+.key-more { display:grid; grid-template-columns:1fr 1fr; gap:0 5%; margin-top:18px; align-items:start }
+.key-more details { border:0; border-bottom:1px solid var(--line) }
+.key-more summary { cursor:pointer; padding:18px 0; align-items:center }
+.key-more summary::after { font:20px var(--mono) }
+.key-more summary:hover { color:var(--accent) }
+.key-more dl div { padding:13px 0; border-top:1px solid var(--line) }
+.key-more dt,.key-more dd { font:15px/1.45 Arial,sans-serif; min-width:0 }
+.key-more dd { text-align:left }
+.key-more kbd { font:13px var(--mono); color:var(--ink) }
+.key-more details:first-child dd { white-space:nowrap }
+.key-more details:last-child dl div { display:grid; grid-template-columns:30% 1fr; align-items:start }
+@media (max-width:800px) {
+  .key-strip { grid-template-columns:repeat(2,1fr); padding:0 }
+  .key-strip li { padding:22px 0; gap:18px }
+  .key-strip li:nth-child(3) { border-left:0 }
+  .key-strip li:nth-child(n+3) { border-top:1px solid var(--line) }
+  .key-more { grid-template-columns:1fr; margin-top:8px }
+  .key-heading { margin-bottom:22px }
+}
+@media (max-width:500px) {
+  .key-heading p { font-size:15px }
+  .key-strip span { gap:8px; font-size:15px }
+  .key-strip kbd { height:36px; min-width:36px; padding:0 10px; border-radius:8px }
+  .key-strip h3 { font-size:15px; gap:6px }
+  .key-strip svg { width:15px; height:15px }
+  .key-more dt,.key-more dd { font-size:14px }
+  .key-more details:last-child dl div { grid-template-columns:1fr; gap:4px }
+  .key-more details:last-child dt { font-weight:600 }
+  .shortcuts { scroll-margin-top:44px }
+}

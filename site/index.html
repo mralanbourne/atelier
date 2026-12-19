@@ -14,7 +14,7 @@
   <link rel="canonical" href="https://atelier.foo.ng/">
   <link rel="icon" href="assets/favicon.png?v=3">
   <link rel="preload" href="assets/fonts/GeistMono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/style.css?v=storage1">
+  <link rel="stylesheet" href="assets/style.css?v=keys2">
 </head>
 <body id="top">
 <header>
@@ -148,24 +148,52 @@
     </div>
   </section>
 
-  <section class="wrap split" id="shortcuts">
-    <div><p class="label">02 / keyboard &amp; mouse</p><h2>shortcuts</h2></div>
-    <dl>
-      <div><dt><kbd>Alt</kbd> <kbd>1</kbd></dt><dd>toggle the Dock</dd></div>
-      <div><dt><kbd>Alt</kbd> <kbd>2</kbd></dt><dd>show or hide the desktop</dd></div>
-      <div><dt><kbd>Alt</kbd> <kbd>3</kbd></dt><dd>switch windows</dd></div>
-      <div><dt><kbd>Alt</kbd> <kbd>4</kbd></dt><dd>close the active window</dd></div>
-      <div><dt>quick tip</dt><dd>use left Alt and the number row above the letters. release both keys after each shortcut.</dd></div>
-      <div><dt><kbd>F6</kbd></dt><dd>change the design in the open Dock</dd></div>
-      <div><dt><kbd>↑</kbd> <kbd>↓</kbd> <kbd>Enter</kbd></dt><dd>select and launch</dd></div>
-      <div><dt><kbd>Esc</kbd></dt><dd>close the menu or Dock</dd></div>
-      <div><dt><kbd>Backspace</kbd></dt><dd>remove the last search character</dd></div>
-      <div><dt>drag from EdenExplorer</dt><dd>drop files and folders on the taskbar to pin them there</dd></div>
-      <div><dt>hover over the Atelier logo</dt><dd>hold for half a second while dragging, then drop inside the Dock to pin there</dd></div>
-      <div><dt>drag a tile</dt><dd>reorder the Dock</dd></div>
-      <div><dt>right-click</dt><dd>choose Atelier in EdenExplorer for pinning and desktop shortcuts</dd></div>
-      <div><dt>End session</dt><dd>click the end button twice within four seconds</dd></div>
-    </dl>
+  <section class="wrap shortcuts" id="shortcuts" aria-labelledby="shortcuts-title">
+    <p class="label">02 / keyboard &amp; mouse</p>
+    <div class="key-heading">
+      <h2 id="shortcuts-title">shortcuts</h2>
+      <p>Use left Alt and the top number row.</p>
+    </div>
+    <ul class="key-strip">
+      <li>
+        <span><kbd>Alt</kbd> + <kbd>1</kbd></span>
+        <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>toggle Dock</h3>
+      </li>
+      <li>
+        <span><kbd>Alt</kbd> + <kbd>2</kbd></span>
+        <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M12 17v4M8 21h8"/></svg>show desktop</h3>
+      </li>
+      <li>
+        <span><kbd>Alt</kbd> + <kbd>3</kbd></span>
+        <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="8" width="14" height="12" rx="2"/><path d="M7 5V4a1 1 0 0 1 1-1h12a2 2 0 0 1 2 2v10a1 1 0 0 1-1 1h-2"/></svg>switch windows</h3>
+      </li>
+      <li>
+        <span><kbd>Alt</kbd> + <kbd>4</kbd></span>
+        <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m9 9 6 6m0-6-6 6"/></svg>close window</h3>
+      </li>
+    </ul>
+    <div class="key-more">
+      <details>
+        <summary>Dock controls</summary>
+        <dl>
+          <div><dt>change theme</dt><dd><kbd>F6</kbd></dd></div>
+          <div><dt>select a tile</dt><dd><kbd>←</kbd> <kbd>↑</kbd> <kbd>↓</kbd> <kbd>→</kbd></dd></div>
+          <div><dt>open selection</dt><dd><kbd>Enter</kbd></dd></div>
+          <div><dt>delete last character</dt><dd><kbd>Backspace</kbd></dd></div>
+          <div><dt>close menu or Dock</dt><dd><kbd>Esc</kbd></dd></div>
+        </dl>
+      </details>
+      <details>
+        <summary>mouse actions</summary>
+        <dl>
+          <div><dt>pin to taskbar</dt><dd>Drag files or folders from EdenExplorer onto the bar.</dd></div>
+          <div><dt>pin to Dock</dt><dd>Hover over the Atelier logo for half a second while dragging, then drop inside the Dock.</dd></div>
+          <div><dt>add to desktop</dt><dd>Right-click an item in EdenExplorer and choose Atelier → Create desktop shortcut.</dd></div>
+          <div><dt>move or unpin</dt><dd>Drag a tile to reorder it. Right-click a custom pin to remove it.</dd></div>
+          <div><dt>end session</dt><dd>Save your work, then click End twice within four seconds.</dd></div>
+        </dl>
+      </details>
+    </div>
   </section>
   <section class="wrap companion" aria-labelledby="library-title">
     <img src="assets/vitrine.svg" width="84" height="84" alt="">
