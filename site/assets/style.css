@@ -321,3 +321,14 @@ footer a[href*="discord.gg"] { color: var(--accent) }
 @media (max-width: 850px) {
   .pitch .file-checks { justify-items: center }
 }
+
+#shortcuts dl div { border-block: 1px solid var(--line); margin-top: -1px; min-height: 77px; padding: 14px 0; gap: 6px }
+#shortcuts dt { display: flex; align-items: center; gap: 13px; font: 18px/1.35 Arial, sans-serif }
+#shortcuts dt svg { width: 20px; height: 20px; flex: none; color: var(--accent) }
+#shortcuts dd { font: 14px var(--mono); white-space: nowrap }
+#shortcuts kbd { display: inline-block; font-size: 15px; color: var(--ink); min-width: 34px; padding: 6px; text-align: center }
+@media (max-width: 480px) {
+  #shortcuts dt { font-size: 15px; gap: 7px }
+  #shortcuts dd { font-size: 11px }
+  #shortcuts kbd { font-size: 13px; min-width: 26px; padding: 5px }
+}
