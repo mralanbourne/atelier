@@ -12,22 +12,6 @@
   <a href="https://atelier.foo.ng/"><b>Website</b></a>
 </p>
 
-> [!TIP]
-> **Seeing this “Restrictions” warning?** Click **OK**. The picker will still open.
->
-> <a href="site/assets/restrictions.png"><img src="site/assets/restrictions.png" alt="Windows Restrictions warning" width="440"></a>
->
-> Check your actual path in **Atelier Explorer**. Examples for accessible files and folders on `I:`
->
-> * **File name** → `I:\Apps\MyApp\MyApp.exe`
-> * **Folder name / Path** → `I:\Apps\MyApp`
->
-> Enter your path at the bottom and select **Open** or **OK**.
->
-> <a href="site/assets/file-picker.png"><img src="site/assets/file-picker.png" alt="Windows picker with File name at the bottom" width="260"></a>
->
-> [See the guide](https://atelier.foo.ng/#file-picker)
-
 <p align="center">
 <img src="docs/images/hero.jpg" alt="The wallpaper Atelier sets in the session: folded titanium with a lime seam">
 </p>
