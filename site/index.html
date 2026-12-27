@@ -3,185 +3,191 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>atelier | your desktop in every session</title>
-  <meta name="description" content="atelier turns a GeForce NOW session into your own Windows desktop: your apps, your files, your settings. One exe, no installer.">
+  <title>Atelier — Your desktop, every session</title>
+  <meta name="description" content="Atelier turns a GeForce NOW session into your own Windows desktop: your apps, your files, your settings. One exe, no installer.">
   <meta name="theme-color" content="#060707">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="atelier | your desktop in every session">
-  <meta property="og:description" content="atelier turns a GeForce NOW session into your own Windows desktop: your apps, your files, your settings. One exe, no installer.">
-  <meta property="og:image" content="https://atelier.foo.ng/assets/desktop.webp?v=6">
+  <meta property="og:title" content="Atelier — Your desktop, every session">
+  <meta property="og:description" content="Atelier turns a GeForce NOW session into your own Windows desktop: your apps, your files, your settings. One exe, no installer.">
+  <meta property="og:image" content="https://atelier.foo.ng/assets/themes/Setup.webp">
   <meta property="og:url" content="https://atelier.foo.ng/">
   <link rel="canonical" href="https://atelier.foo.ng/">
   <link rel="icon" href="assets/favicon.png?v=3">
-  <link rel="preload" href="assets/fonts/GeistMono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/style.css?v=motion108">
+  <link rel="preload" href="assets/fonts/Inter-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css?v=glass2">
 </head>
 <body id="top">
-<header>
-  <div class="wrap bar">
-    <a class="brand" href="#top"><img src="assets/atelier.svg" width="36" height="36" alt="">atelier</a>
-    <nav aria-label="sections">
-      <a href="#apps">apps</a>
-      <a href="#guide">guide</a>
-      <a href="#shortcuts">shortcuts</a>
-    </nav>
-    <a class="get" href="https://github.com/mralanbourne/atelier/releases/latest/download/Atelier.exe">download <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
-  </div>
-</header>
+<svg class="defs" aria-hidden="true"><symbol id="i-mark" viewBox="0 0 40 30"><path fill="currentColor" stroke="none" d="M0 30 16 0H24L40 30H31L20 9 9 30ZM13 30 20 17 24 24 21 30Z"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+<symbol id="i-discord" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M5 5Q7 4 9 3.8l.6 1.4q2.4-.4 4.8 0l.6-1.4q2 .2 4 1.2 3.4 5 3.4 12.1-2.2 1.8-5.5 2.8l-1.2-2q1.5-.5 2.6-1.4l-.6-.4q-5.7 3-11.4 0l-.6.4q1.1.9 2.6 1.4l-1.2 2q-3.3-1-5.5-2.8Q1.6 10 5 5ZM7 12.4a1.9 2.2 0 1 0 3.8 0 1.9 2.2 0 1 0-3.8 0Zm6.2 0a1.9 2.2 0 1 0 3.8 0 1.9 2.2 0 1 0-3.8 0Z"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4a1.6 1.6 0 0 1 2.4-1.4l13 8a1.6 1.6 0 0 1 0 2.8l-13 8A1.6 1.6 0 0 1 5 20Z"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="3"/><path d="M15 5V4a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
+<symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="i-tune" viewBox="0 0 24 24"><path d="M3 7h3m4 0h11M3 17h11m4 0h3"/><circle cx="8" cy="7" r="2.4"/><circle cx="16" cy="17" r="2.4"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path stroke-width="3.5" d="M8 5v14m8-14v14"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+<symbol id="i-keys" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M6 9h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1M6 12h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1M8 15h8"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+</svg>
 <main>
-  <section class="hero" aria-labelledby="headline">
-    <div class="wrap intro">
-      <div class="art">
-        <div class="ridge" aria-hidden="true">
-          <picture><source media="(max-width: 800px)" srcset="assets/mobile.webp"><img src="assets/wallpaper.webp?v=3" width="2400" height="1350" fetchpriority="high" alt=""></picture>
-          <canvas class="silk"></canvas>
-          <svg class="trace" viewBox="0 0 1672 941" fill="none">
-            <path pathLength="100" d="M518 844 Q756 636 952 497 Q1093 391 1207 290 Q1229 267 1288 290"/>
-            <path pathLength="100" d="M1040 446 Q1150 261 1206 204 Q1222 193 1243 201 Q1320 234 1448 390"/>
-          </svg>
-        </div>
-        <div class="finish" role="group" aria-label="preview website colors" hidden>
-          <button type="button" aria-label="titanium" data-tone="titanium" aria-pressed="true"></button>
-          <button type="button" aria-label="frost" data-tone="frost" aria-pressed="false"></button>
-          <button type="button" aria-label="graphite" data-tone="graphite" aria-pressed="false"></button>
-          <span aria-live="polite">titanium</span>
-          <select class="effect" aria-label="Wallpaper motion">
-            <option>Reflex</option><option>Aurora</option><option>Schwebe</option><option>Still</option>
-          </select>
-          <button type="button" class="pause" aria-label="pause animation" hidden><svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor"><path d="M3 2h3v12H3zm7 0h3v12h-3z"/></svg></button>
-        </div>
-        <a class="preview" href="assets/desktop.webp?v=6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg> view desktop</a>
-      </div>
-      <div class="pitch">
-        <h1 id="headline">your desktop,<br><span>every session<span class="dot">.</span></span></h1>
-        <p class="lead">Atelier turns a GeForce NOW game session into a Windows desktop with your own apps, files and settings.</p>
-        <div class="actions">
-          <a class="primary" href="https://github.com/mralanbourne/atelier/releases/latest/download/Atelier.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> download atelier.exe</a>
-          <a class="primary discord" href="https://discord.gg/Tj7XdGaysG"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-8l-6 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z M7 9h10M7 13h6"/></svg> join Discord</a>
-          <button type="button" id="copy" aria-label="copy https://atelier.foo.ng">atelier.foo.ng <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h11v12H9zM5 15H3V3h11v2"/></svg></button>
-          <span id="feedback" role="status"></span>
-        </div>
-      </div>
+<section class="hero" id="desktop" aria-label="Interactive Atelier desktop">
+  <div class="ridge" aria-hidden="true"><img src="assets/themes/Pacific.webp" srcset="assets/themes/Compact.webp 1440w, assets/themes/Pacific.webp 2560w" sizes="(min-width: 1000px) 1800px, 100vw" fetchpriority="high" alt=""><canvas class="silk"></canvas></div>
+  <header>
+    <a class="brand" href="#desktop"><svg aria-hidden="true"><use href="#i-mark"/></svg> Atelier</a>
+    <nav class="glass" aria-label="Main"><a href="#desktop" aria-current="location">Desktop</a><a href="#apps">Apps</a><a href="#guide">Guide</a><a href="#shortcuts">Shortcuts</a></nav>
+    <a class="social glass" href="https://discord.gg/Tj7XdGaysG"><svg aria-hidden="true"><use href="#i-discord"/></svg> Join Discord</a>
+    <button class="mobile glass" aria-label="Menu" aria-expanded="false"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
+  </header>
+  <div class="pitch">
+    <svg class="emblem" viewBox="-4 -6 48 42" aria-hidden="true"><use href="#i-mark" x="0" y="0" width="40" height="30"/></svg>
+    <h1>Your desktop,<br> every session.</h1>
+    <p>Bring your apps, files and settings to GeForce NOW.</p>
+    <div class="actions">
+      <a class="button primary" href="https://github.com/mralanbourne/atelier/releases/latest/download/Atelier.exe"><svg aria-hidden="true"><use href="#i-down"/></svg> Download Atelier</a>
+      <a class="button glass watch" href="#guide"><svg aria-hidden="true"><use href="#i-play"/></svg> Watch guide</a>
     </div>
+    <button id="copy" aria-label="Copy https://atelier.foo.ng">atelier.foo.ng <svg aria-hidden="true"><use href="#i-copy"/></svg></button><span id="feedback" role="status"></span>
+  </div>
+  <div class="bottom">
+    <button class="theme glass" aria-controls="panel" aria-expanded="false"><img src="assets/themes/Compact.webp" alt=""><span>Pacific</span><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+    <div class="dock glass" role="group" aria-label="App previews">
+      <button class="tile" data-start aria-label="Open Start" aria-expanded="false"><svg aria-hidden="true"><use href="#i-mark"/></svg><span>Start</span></button>
+      <button type="button" class="tile" data-app="0" aria-label="Pacific Explorer"><img width="56" height="56" src="assets/icons/EdenExplorer.webp" alt=""><span>Pacific Explorer</span></button>
+      <button type="button" class="tile" data-app="1" aria-label="Steam"><img width="56" height="56" src="assets/icons/AtelierSteam.webp" alt=""><span>Steam</span></button>
+      <button type="button" class="tile" data-app="2" aria-label="Zen Browser"><img width="56" height="56" src="assets/icons/zen.webp" alt=""><span>Zen Browser</span></button>
+      <button type="button" class="tile" data-app="3" aria-label="Heroic"><img width="56" height="56" src="assets/icons/Heroic.webp" alt=""><span>Heroic</span></button>
+      <button type="button" class="tile" data-app="4" aria-label="Game Manager"><img width="56" height="56" src="assets/icons/GameManager.webp" alt=""><span>Game Manager</span></button>
+      <button type="button" class="tile" data-app="5" aria-label="CloudStore"><img width="56" height="56" src="assets/icons/CloudStore.webp" alt=""><span>CloudStore</span></button>
+      <button type="button" class="tile" data-app="7" aria-label="Argus"><img width="56" height="56" src="assets/icons/Argus.webp" alt=""><span>Argus</span></button>
+      <i></i><a href="#shortcuts" class="tile tool" aria-label="Shortcuts"><svg aria-hidden="true"><use href="#i-keys"/></svg><span>Shortcuts</span></a>
+      <button class="tile tool" data-settings aria-label="Desktop settings" aria-expanded="false"><svg aria-hidden="true"><use href="#i-tune"/></svg><span>Settings</span></button>
+    </div>
+    <button class="preview glass" aria-pressed="false"><svg aria-hidden="true"><use href="#i-expand"/></svg><span>Preview</span></button>
+  </div>
+  <section class="panel glass" id="panel" aria-label="Desktop settings" hidden>
+    <div class="line"><h2>Desktop preview</h2><button class="close" aria-label="Close settings"><svg aria-hidden="true"><use href="#i-close"/></svg></button></div>
+    <div class="themes" role="group" aria-label="Wallpaper"><button data-theme="Pacific" aria-pressed="true"><img src="assets/themes/Compact.webp" alt="" loading="lazy">Pacific</button><button data-theme="Titanium" aria-pressed="false"><img src="assets/themes/Titanium.webp" alt="" loading="lazy">Titanium</button><button data-theme="Frost" aria-pressed="false"><img src="assets/themes/Frost.webp" alt="" loading="lazy">Frost</button><button data-theme="Graphite" aria-pressed="false"><img src="assets/themes/Graphite.webp" alt="" loading="lazy">Graphite</button></div>
+    <label>Motion<select class="effect"><option>Reflex</option><option>Aurora</option><option>Schwebe</option><option>Still</option></select></label>
+    <label>Layout<select id="layout"><option value="dock">Floating dock</option><option value="center">Centered taskbar</option><option value="left">Left taskbar</option><option value="off">No bottom bar</option></select></label>
+    <label>Top bar<input type="checkbox" id="showbar" checked></label>
+    <small>Preview only. Set your preferences in Atelier.</small>
   </section>
-  <section class="wrap strip" id="apps" aria-labelledby="inside">
-    <div class="sectionline">
-      <h2 class="label" id="inside">inside the dock</h2>
-      <button type="button" id="expand" hidden aria-controls="app-list" aria-expanded="false">show details +</button>
-    </div>
-    <ul class="icons">
-      <li><img src="assets/icons/AtelierSteam.webp" width="38" height="38" alt=""><span>steam</span></li>
-      <li><img src="assets/icons/zen.webp?v=6" width="38" height="38" alt=""><span>zen browser</span></li>
-      <li><img src="assets/icons/EdenExplorer.webp" width="38" height="38" alt=""><span>explorer</span></li>
-      <li><img src="assets/icons/Heroic.webp" width="38" height="38" alt=""><span>heroic</span></li>
-      <li><img src="assets/icons/GameManager.webp" width="38" height="38" alt=""><span>game manager</span></li>
-      <li><img src="assets/icons/CloudStore.webp" width="38" height="38" alt=""><span>cloudstore</span></li>
-      <li><img src="assets/icons/7zFM.webp" width="38" height="38" alt=""><span>7-zip</span></li>
-      <li><img src="assets/icons/notepad++.webp" width="38" height="38" alt=""><span>notepad++</span></li>
-      <li><img src="assets/icons/nvidiaProfileInspector.webp" width="38" height="38" alt=""><span>profile inspector</span></li>
-      <li><img src="assets/icons/Argus.webp" width="38" height="38" alt=""><span>system stats</span></li>
-      <li><img src="assets/icons/mpv.webp" width="38" height="38" alt=""><span>mpv</span></li>
-      <li><img src="assets/icons/qbittorrent.webp?v=6" width="38" height="38" alt=""><span>qbittorrent</span></li>
-    </ul>
-    <ul id="app-list">
-      <li><img src="assets/icons/AtelierSteam.webp" width="38" height="38" alt=""><div><h3>steam</h3><p>sign in to your steam library and launch your games.</p></div></li>
-      <li><img src="assets/icons/zen.webp?v=6" width="38" height="38" alt=""><div><h3>zen browser</h3><p>keep your bookmarks and browser profile between sessions.</p></div></li>
-      <li><img src="assets/icons/EdenExplorer.webp" width="38" height="38" alt=""><div><h3>explorer</h3><p>browse both drives and manage your downloads.</p></div></li>
-      <li><img src="assets/icons/Heroic.webp" width="38" height="38" alt=""><div><h3>heroic</h3><p>manage games from epic, gog and amazon.</p></div></li>
-      <li><img src="assets/icons/GameManager.webp" width="38" height="38" alt=""><div><h3>game manager</h3><p>Your Hub for easier access to hundreds of Games</p></div></li>
-      <li><img src="assets/icons/CloudStore.webp" width="38" height="38" alt=""><div><h3>cloudstore</h3><p>browse the store and install available games.</p></div></li>
-      <li><img src="assets/icons/7zFM.webp" width="38" height="38" alt=""><div><h3>7-zip</h3><p>create archives and unpack files.</p></div></li>
-      <li><img src="assets/icons/notepad++.webp" width="38" height="38" alt=""><div><h3>notepad++</h3><p>edit text files, settings and logs.</p></div></li>
-      <li><img src="assets/icons/nvidiaProfileInspector.webp" width="38" height="38" alt=""><div><h3>profile inspector</h3><p>adjust graphics settings for individual games.</p></div></li>
-      <li><img src="assets/icons/Argus.webp" width="38" height="38" alt=""><div><h3>system stats</h3><p>choose Argus or download System Informer to view running apps and system activity.</p></div></li>
-      <li><img src="assets/icons/mpv.webp" width="38" height="38" alt=""><div><h3>mpv</h3><p>open music and video files.</p></div></li>
-      <li><img src="assets/icons/qbittorrent.webp?v=6" width="38" height="38" alt=""><div><h3>qbittorrent</h3><p>download files using torrent or magnet links.</p></div></li>
-    </ul>
+  <div class="desktopbar glass" hidden><b><svg aria-hidden="true"><use href="#i-mark"/></svg> Atelier</b><span>File　 View　 Go　 Window</span><time></time></div>
+  <button class="leave glass" hidden><svg aria-hidden="true"><use href="#i-close"/></svg> Exit preview</button>
+  <section class="launcher panel glass" aria-label="Start" hidden>
+    <div class="line"><h2>Start</h2><button class="close" aria-label="Close Start"><svg aria-hidden="true"><use href="#i-close"/></svg></button></div>
+    <input type="search" aria-label="Search apps" placeholder="Search apps">
+    <div class="startgrid"></div><p hidden>No apps found.</p>
+    <button data-settings><svg aria-hidden="true"><use href="#i-tune"/></svg> Desktop settings</button>
   </section>
-
-  <section class="wrap split" id="guide">
-    <div>
-      <p class="label">01 / video</p>
-      <h2>Installation Guide</h2>
-      <div id="tutorial">
-        <img src="assets/desktop.webp?v=6" alt="" width="1920" height="1080" decoding="async" loading="lazy">
-        <p>video coming soon</p>
+</section>
+<div class="content">
+<section class="wrap" id="apps">
+  <div class="heading"><div><p class="label">Inside Atelier</p><h2>Choose your apps</h2></div>
+    <p>Pick one per group to try in the preview.<br>In Atelier, change them anytime in <a class="resource" href="#layout-guide">Desktop setup</a>.</p>
+  </div>
+  <div class="choices">
+    <fieldset class="glass" data-slot="2"><legend>Browser</legend>
+      <label><img src="assets/icons/zen.webp" width="32" height="32" alt="">Zen Browser<input type="radio" name="choice-2" value="Zen Browser" checked></label>
+      <label><img src="assets/icons/waterfox.png" width="32" height="32" alt="">Waterfox<input type="radio" name="choice-2" value="Waterfox"></label>
+      <label><img src="assets/icons/chrome.png" width="32" height="32" alt="">Google Chrome<input type="radio" name="choice-2" value="Google Chrome"></label>
+    </fieldset>
+    <fieldset class="glass" data-slot="0"><legend>File manager</legend>
+      <label><img src="assets/icons/EdenExplorer.webp" width="32" height="32" alt="">Pacific Explorer<input type="radio" name="choice-0" value="Pacific Explorer" checked></label>
+      <label><img src="assets/icons/explorer.png" width="32" height="32" alt="">Explorer++<input type="radio" name="choice-0" value="Explorer++"></label>
+      <label><img src="assets/icons/rusty.png" width="32" height="32" alt="">RustyFiles<input type="radio" name="choice-0" value="RustyFiles"></label>
+    </fieldset>
+    <fieldset class="glass" data-slot="7"><legend>Task manager</legend>
+      <label><img src="assets/icons/Argus.webp" width="32" height="32" alt="">Argus<input type="radio" name="choice-7" value="Argus" checked></label>
+      <label><img src="assets/icons/informer.png" width="32" height="32" alt="">System Informer<input type="radio" name="choice-7" value="System Informer"></label>
+    </fieldset>
+  </div>
+  <div class="app-actions"><h3>More apps</h3><button class="button glass see-apps">Preview my desktop ↑</button></div>
+  <div class="library glass">
+    <button type="button" class="tile" data-app="1" aria-label="Steam"><img width="56" height="56" src="assets/icons/AtelierSteam.webp" alt=""><span>Steam</span></button>
+    <button type="button" class="tile" data-app="3" aria-label="Heroic"><img width="56" height="56" src="assets/icons/Heroic.webp" alt=""><span>Heroic</span></button>
+    <button type="button" class="tile" data-app="4" aria-label="Game Manager"><img width="56" height="56" src="assets/icons/GameManager.webp" alt=""><span>Game Manager</span></button>
+    <button type="button" class="tile" data-app="5" aria-label="CloudStore"><img width="56" height="56" src="assets/icons/CloudStore.webp" alt=""><span>CloudStore</span></button>
+    <button type="button" class="tile" data-app="6" aria-label="7-Zip"><img width="56" height="56" src="assets/icons/7zFM.webp" alt=""><span>7-Zip</span></button>
+    <button type="button" class="tile" data-app="8" aria-label="Notepad++"><img width="56" height="56" src="assets/icons/notepad++.webp" alt=""><span>Notepad++</span></button>
+    <button type="button" class="tile" data-app="9" aria-label="Profile Inspector"><img width="56" height="56" src="assets/icons/nvidiaProfileInspector.webp" alt=""><span>Profile Inspector</span></button>
+    <button type="button" class="tile" data-app="10" aria-label="mpv"><img width="56" height="56" src="assets/icons/mpv.webp" alt=""><span>mpv</span></button>
+    <button type="button" class="tile" data-app="11" aria-label="qBittorrent"><img width="56" height="56" src="assets/icons/qbittorrent.webp" alt=""><span>qBittorrent</span></button></div>
+  <div class="setup split">
+    <button class="shot" aria-label="Enlarge desktop setup"><img src="assets/themes/Setup.webp" width="1280" height="1024" loading="lazy" alt="Atelier setup showing Pacific and the wallpaper motion choices"><svg aria-hidden="true"><use href="#i-expand"/></svg></button>
+    <div><p class="label">Desktop setup</p><h2>Make it yours.</h2>
+      <p>Choose a wallpaper and try the dock or a full taskbar. Set your browser, file manager and task manager in the same walkthrough.</p>
+      <p>Change your mind anytime in <strong>Start → Settings → Desktop setup</strong>.</p>
+      <button class="button glass try"><svg aria-hidden="true"><use href="#i-tune"/></svg> Try the desktop</button>
+    </div>
+  </div>
+</section>
+<section class="wrap" id="guide">
+  <p class="label">Getting started</p><h2>Installation guide</h2>
+  <div class="split">
+    <div><button class="film watch"><img src="assets/themes/Compact.webp" alt="" loading="lazy" width="1440" height="810"><span><svg aria-hidden="true"><use href="#i-play"/></svg> Watch guide</span></button>
+    <iframe id="guide-video" title="Atelier installation guide" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" hidden></iframe>
+    <a class="resource" id="watch" href="https://youtu.be/NUcXJQji9rI" target="_blank" rel="noopener">Open on YouTube ↗</a></div>
+    <ol>
+      <li><h3>Check your membership</h3><p>Atelier supports Performance and Ultimate memberships sold directly by NVIDIA. Free accounts and Alliance providers aren’t supported.</p><a class="resource" href="https://nvidia.custhelp.com/app/answers/detail/a_id/5023/">Check your provider ↗</a></li>
+      <li><h3>Choose storage</h3><p>To keep installed games between sessions, use the Persistent Cloud Storage add-on. Single-session storage clears when you leave.</p><a class="resource" href="https://www.nvidia.com/en-us/account/gfn/manage-storage/">Manage storage ↗</a></li>
+      <li><h3>Get Atelier</h3><p>Follow the video with the latest Windows build.</p><a class="resource" href="https://github.com/mralanbourne/atelier/releases/latest/download/Atelier.exe">Download Atelier.exe ↓</a></li>
+    </ol>
+  </div>
+  <div class="faq">
+    <details><summary>Which apps can I choose?</summary><p>Pick Zen, Waterfox or Google Chrome Stable. Atelier checks your browser for updates during setup and at startup. Choose Pacific, Explorer++ or RustyFiles for files, and Argus or System Informer for system activity.</p></details>
+    <details id="layout-guide"><summary>How do I change the layout or animation?</summary>
+      <div class="walk">
+        <div class="steps">
+          <button aria-pressed="true" aria-controls="open-start"><strong>Open Settings</strong>Click the Atelier logo in the dock or taskbar, or press Alt + Space. Click the gear beside the power button.</button>
+          <button aria-pressed="false" aria-controls="open-settings"><strong>Change the layout</strong>Choose Desktop setup for the dock, taskbar, auto-hide, top bar and Start layout.</button>
+          <button aria-pressed="false" aria-controls="open-motion"><strong>Change the animation</strong>Choose Animated wallpaper in Settings. Pick Reflex, Aurora or Schwebe, or choose Still to turn motion off.</button>
+        </div>
+        <div class="shots">
+          <button class="walk-shot" id="open-start" aria-label="Enlarge Start menu"><span class="annotated"><img src="assets/guide/Start.webp" alt="Atelier logo in the dock and Settings gear in Start" width="1104" height="620" loading="lazy"><i class="logo-ring" data-number="1"></i><i class="gear-ring" data-number="2"></i></span></button>
+          <button class="walk-shot" id="open-settings" aria-label="Enlarge Desktop setup location" hidden><span class="annotated"><img src="assets/guide/Settings.webp" alt="Desktop setup at the top of Settings" width="1104" height="620" loading="lazy"><i class="setup-ring"></i></span></button>
+          <button class="walk-shot" id="open-motion" aria-label="Enlarge animation options" hidden><span class="annotated"><img src="assets/guide/Motion.webp" alt="Animated wallpaper options in Start" width="1104" height="620" loading="lazy"><i class="motion-ring"></i></span></button>
+        </div>
       </div>
-      <a class="resource" id="watch" hidden>watch on YouTube ↗</a>
-    </div>
-    <div class="guide-text">
-      <ol>
-        <li><h3>check your provider</h3>
-          <p>this guide covers Performance and Ultimate memberships sold directly by NVIDIA. Atelier does not support Free accounts or GeForce NOW Alliance providers.</p>
-          <a class="resource" href="https://nvidia.custhelp.com/app/answers/detail/a_id/5023/">check your region and provider ↗</a></li>
-        <li><h3>choose your game storage</h3>
-          <p>keeping an installed game between sessions requires the paid Persistent Cloud Storage add-on. single-session storage clears when you leave.</p>
-          <a class="resource" href="https://www.nvidia.com/en-us/account/gfn/manage-storage/">manage storage at NVIDIA ↗</a>
-        </li>
-      </ol>
-      <details>
-        <summary>how do i change the design?</summary>
-        <p>on your first desktop, preview Pacific, Titanium, Frost or Graphite. choose a floating dock, a full taskbar with centered or left-aligned icons, or no bottom bar. choose auto-hide or always visible for the dock or taskbar. the top menu bar has its own auto-hide setting. keep Zen or download Waterfox or Google Chrome Stable. Atelier checks your chosen browser for updates at session start.</p>
-        <p>the assistant opens once. after applying or skipping, use Start → Settings → Desktop setup or right-click the desktop to change these settings, switch between Argus and System Informer, or pick a grid or list for Start. Alt + Space opens Start even with both bars hidden. choose Pacific in list or grid view, Explorer++ in dark mode or RustyFiles. supported file and folder dialogs follow your choice. Explorer++ uses a matching dark Atelier picker. RustyFiles uses its own picker. both alternatives download on demand. open Start → Settings → Animated wallpaper to switch between Still, Reflex, Aurora and Schwebe anytime.</p>
-      </details>
-      <details>
-        <summary>how do i change resolution or arrange windows?</summary>
-        <p>choose your resolution and aspect ratio in the streaming client. when the session reports a new display size, Atelier adjusts its layout automatically. if the stream keeps the old format after reconnecting, start a new session with the desired settings.</p>
-        <p>drag a resizable window by its title bar to an edge or corner. right-click a running app on the bar and choose Snap for more layouts or to restore its previous size.</p>
-      </details>
-      <details>
-        <summary>how do i organize files in Pacific?</summary>
-        <p>drag files or folders onto a folder or sidebar location. hold Ctrl to copy or Shift to move. combine Filter with search and use Sort to change the order or keep folders first. open another window with Ctrl + Alt + N. drag the title bar to a side, corner or the top. use Snap for thirds or to restore the previous size.</p>
-      </details>
-      <details>
-        <summary>how do i bring my own game If it needs to be installed with Admin Rights?</summary>
-        <p>Install it on your local PC. zip its folder using something like 7Zip on the 0-Store setting. download the archive into your session by using cloud storage like Drive or other Providers and use 7-Zip to extract it anywhere on <code>I:</code>. launch the game from the extracted folder.</p>
-        <p>for games that require anti-cheat, use the regular geforce now launch option.</p>
-      </details>
-      <details>
-        <summary>how do i end a session?</summary>
-        <p>save your work first. press Alt + Space and select end session. confirm within four seconds. closing the window only hides it.</p>
-      </details>
-    </div>
-  </section>
-
-  <section class="wrap split" id="shortcuts">
-    <div><p class="label">02 / keyboard</p><h2>shortcuts</h2></div>
-    <dl>
+    </details>
+    <details><summary>How do I change resolution or arrange windows?</summary><p>Set resolution and aspect ratio in the streaming client. Atelier adapts when the display changes. If the old format persists after reconnecting, start a new session with the desired settings.</p>
+  <p>Drag a window to an edge or corner. Right-click a running app on the bar and choose Snap for thirds or to restore its previous size.</p></details>
+    <details id="file-picker"><summary>How do I find my files?</summary><p>Check the file path in your chosen explorer. In a file dialog, enter the path, for example <code>I:\Apps\MyApp\MyApp.exe</code>, or choose its folder. Confirm with Open or OK.</p>
+  <p>In Pacific, drag files onto a folder or sidebar location. Hold Ctrl to copy or Shift to move. Combine search with Filter and Sort. Ctrl + Alt + N opens another window.</p></details>
+    <details><summary>Can I bring an installed game?</summary><p>For a game that supports portable installation, archive its folder on your PC with 7-Zip in Store mode. Transfer the archive through your cloud storage, extract it to <code>I:\</code> and launch it there. For games that require anti-cheat, use the regular GeForce NOW launch option.</p></details>
+    <details><summary>How do I end a session?</summary><p>Save your work. Press Alt + Space, select End session and confirm within four seconds. Closing the window only hides it.</p></details>
+  </div>
+</section>
+<section class="wrap split" id="shortcuts">
+  <div><p class="label">Keyboard</p><h2>Shortcuts</h2></div>
+  <dl>
       <div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7V5a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2ZM2 9h20"/></svg>Open Explorer</dt><dd><kbd>Alt</kbd> + <kbd>E</kbd></dd></div>
       <div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Open Start</dt><dd><kbd>Alt</kbd> + <kbd>Space</kbd></dd></div>
       <div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="15" height="13" rx="2"/><path d="M8 19v1a1 1 0 0 0 1 1h11a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2"/></svg>Switch windows</dt><dd><kbd>Ctrl</kbd> + <kbd>Tab</kbd></dd></div>
       <div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M12 18v3m-4 0h8"/></svg>Show desktop</dt><dd><kbd>Alt</kbd> + <kbd>D</kbd></dd></div>
     </dl>
-  </section>
-  <section class="wrap companion" aria-labelledby="library-title">
-    <img src="assets/vitrine.svg" width="84" height="84" alt="">
-    <div><p class="label">03 / companion app</p><h2 id="library-title">vitrine</h2></div>
-    <p>a local library for your games and saves. vitrine is in private testing and ships separately from atelier.</p>
-  </section>
+</section>
+<aside class="wrap companion glass"><img src="assets/vitrine.svg" alt="" width="58" height="58"><div><h2>Vitrine</h2><p>A local library for your games and saves. Available separately in private testing.</p></div></aside>
+<footer class="wrap"><a class="brand" href="#desktop"><svg aria-hidden="true"><use href="#i-mark"/></svg> Atelier</a><p>Atelier is an independent fan project built by people who love GeForce NOW. NVIDIA does not sponsor or support it. Please use it responsibly.</p><a href="https://discord.gg/Tj7XdGaysG">Discord ↗</a><a href="#desktop">Back to top ↑</a></footer>
+</div>
 </main>
-<footer>
-  <div class="wrap">
-    <a class="brand" href="#top"><img src="assets/atelier.svg" width="36" height="36" alt="">atelier</a>
-    <div><h2>we love nvidia</h2><p>we built atelier because we enjoy geforce now. please use it responsibly. this independent fan project has no affiliation with or support from nvidia.</p></div>
-    <a href="https://discord.gg/Tj7XdGaysG">get help on Discord ↗</a>
-    <a href="#top">back to top ↑</a>
-  </div>
-</footer>
-<dialog aria-label="desktop preview">
-  <button type="button" aria-label="close preview">close ×</button>
-  <div class="screen" data-mode="dock">
-    <img class="backdrop" loading="lazy" src="assets/wallpaper.webp?v=3" alt="">
-    <img class="bar-image" loading="lazy" src="assets/bar.webp?v=6" alt="">
-    <img class="panel-image" loading="lazy" src="assets/dock.webp?v=6" alt="atelier desktop with the dock open">
-  </div>
-  <div class="modes" role="group" aria-label="preview desktop views">
-    <button type="button" aria-pressed="false" data-mode="setup">setup</button>
-    <button type="button" aria-pressed="true" data-mode="dock">dock</button>
-    <button type="button" aria-pressed="false" data-mode="search">search</button>
-    <button type="button" aria-pressed="false" data-mode="desktop">desktop</button>
-  </div>
-</dialog>
-<script src="assets/site.js?v=motion108" defer></script>
-</body>
-</html>
+<dialog aria-label="Preview"><button class="close" aria-label="Close dialog"><svg aria-hidden="true"><use href="#i-close"/></svg></button><div class="viewer"></div></dialog>
+<template id="descriptions">
+  <p>Browse files on your session and storage drives. Switch file managers in Desktop setup.</p>
+  <p>Sign in to your Steam library to browse and launch your games.</p>
+  <p>Browse the web from your desktop. Choose Zen Browser, Waterfox or Google Chrome Stable in Desktop setup.</p>
+  <p>Manage your Epic, GOG and Amazon games in one launcher.</p>
+  <p>Find and launch games from one place.</p>
+  <p>Browse the store and install available games.</p>
+  <p>Create archives and extract files directly to your storage drive.</p>
+  <p>Check running apps and system activity. Choose Argus or System Informer in Desktop setup.</p>
+  <p>Edit text files and settings, or read a session log.</p>
+  <p>Inspect graphics profiles and tune settings for individual games.</p>
+  <p>Play local video and audio files.</p>
+  <p>Manage downloads from torrent files and magnet links.</p>
+</template>
+<script src="assets/site.js?v=glass2" defer></script>
+</body></html>

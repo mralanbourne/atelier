@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="336" viewBox="0 0 1200 336" role="img" aria-labelledby="name">
+  <title id="name">Atelier — Your desktop, every session.</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#545375"/><stop offset=".46" stop-color="#d28c80"/><stop offset=".74" stop-color="#ffbf89"/><stop offset="1" stop-color="#503849"/>
+    </linearGradient>
+    <radialGradient id="sunset">
+      <stop stop-color="#fff5c3"/><stop offset=".28" stop-color="#ffc579" stop-opacity=".85"/><stop offset="1" stop-color="#f99677" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#12111c"/><stop offset=".27" stop-color="#211927" stop-opacity=".95"/><stop offset=".66" stop-color="#311f38" stop-opacity=".04"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#e39778"/><stop offset="1" stop-color="#392e48"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="336" rx="32"/></clipPath>
+    <g id="tower" fill="#452635">
+      <path d="M-11 0h8v228h-11zm14 0h8l3 228H3z"/>
+      <path d="M-9 10H9m-18 25H9m-18 29H9m-18 36H9m-18 44H9m-18 14H9m-18 43H9" stroke="#452635" stroke-width="6"/>
+      <path d="M-11 0l-3 228M3 0v228" stroke="#ce6756" stroke-width="2"/>
+    </g>
+    <pattern id="cables" width="15" height="220" patternUnits="userSpaceOnUse"><path d="M0 0v220" stroke="#572e39" stroke-width="2"/></pattern>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h1200v336H0z"/>
+    <ellipse cx="760" cy="212" rx="412" ry="298" fill="url(#sunset)"/>
+    <circle cx="760" cy="212" r="26" fill="#fff3cd"/>
+    <path fill="#925866" opacity=".62" d="M0 170L418 142l94 44 79 15 62 25 52 3 36 17 70-12 57-22 75-8 146-76 111-16v167H0Z"/>
+    <path fill="#50384e" d="M0 158l556 52 64 19 56 6 55 18 143-20 112 6 85-51 129-47v145H0Z"/>
+    <path fill="url(#sea)" d="M0 249h1200v87H0z"/>
+    <path d="M728 251h69m-120 6h89m-40 4h114m-137 5h72m-85 10h117m-74 6h105m-187 12h134m-79 9h131m-176 14h79" stroke="#ffd398" stroke-width="2" opacity=".6"/>
+    <path d="M573 226Q718 216 825 131Q887 272 1035 31Q1107 146 1200 131V149L573 227Z" fill="url(#cables)"/>
+    <path d="M573 226Q718 216 825 131Q887 272 1035 31Q1107 146 1200 131" stroke="#532936" stroke-width="3" fill="none"/>
+    <path d="M550 227L1200 138v15L550 231Z" fill="#341f31"/>
+    <path d="M550 227L1200 138" stroke="#e67f59" stroke-width="2"/>
+    <use href="#tower" transform="translate(825 128) scale(.54)"/>
+    <use href="#tower" transform="translate(1035 27)"/>
+    <path fill="#211e33" d="M1200 182l-49 14-50 47-55 23-39 6-54 32-89 32h336Z"/>
+    <path fill="url(#shade)" d="M0 0h1200v336H0z"/>
+    <path fill="white" transform="translate(72 87) scale(1.13)" d="M2 86L40 14H60L98 86H76L50 35L23 86ZM33 86L50 53L59 70L50 86Z"/>
+    <g font-family="Inter,Arial,sans-serif">
+      <text x="202" y="185" fill="white" font-size="112" font-weight="600" letter-spacing="-6">Atelier</text>
+      <text x="76" y="245" fill="#ffdbc3" font-size="36" letter-spacing="-1">Your desktop, every session.</text>
+    </g>
+  </g>
+</svg>
