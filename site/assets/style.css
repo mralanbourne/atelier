@@ -332,3 +332,13 @@ footer a[href*="discord.gg"] { color: var(--accent) }
   #shortcuts dd { font-size: 11px }
   #shortcuts kbd { font-size: 13px; min-width: 26px; padding: 5px }
 }
+
+.finish .effect { background:#15171a; color:#f1f3f5; font:inherit; border:1px solid #ffffff26; border-radius:18px; padding:5px 6px; margin:0 4px; color-scheme:dark }
+.finish .effect:focus-visible { outline:2px solid var(--accent) }
+@media (max-width:440px) {
+  .art { flex-wrap:wrap; align-content:flex-end }
+  .finish .effect { max-width:78px; padding-inline:2px; margin:0 }
+  .finish button { width:24px }
+  .finish .pause { width:21px }
+}
+@media (prefers-reduced-motion:reduce) { .finish .effect { display:none } }

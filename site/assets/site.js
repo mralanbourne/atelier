@@ -103,126 +103,119 @@ modes.forEach(button => button.onclick = () => {
   panel.replaceWith(next);
 });
 
-// A bundle of flowing curves. Each cross section twists around a shared spine.
-function animateSilk(canvas) {
-  const ctx = canvas.getContext('2d');
+// The wallpaper provides the highlight mask. Rebuild only when the image or viewport changes.
+function animateWallpaper(canvas) {
+  const ctx=canvas.getContext('2d');
   if (!ctx) return;
-  let visible = true, frame, last, time = 0, pulse = 0;
-  let aimX = .72, aimY = .45, x = aimX, y = aimY, strength = 0, hover = 0;
-  const pause = finish.querySelector('.pause');
-  const {sin, cos, exp} = Math;
-  const width = 1600, height = 900;
-  const compact = matchMedia('(max-width: 800px)');
-  const points = 80;
-  const spine = new Float32Array(points + 1);
-  const twist = new Float32Array(points + 1);
-  const depth = new Float32Array(points + 1);
+  const image=ridge.querySelector('img');
+  const mask=document.createElement('canvas');
+  const selector=finish.querySelector('.effect'), pause=finish.querySelector('.pause');
+  let visible=true, frame, last=0, time=0;
+  const {sin,cos}=Math;
   function resize() {
-    const w = Math.min(compact.matches ? 800 : 1280, Math.round(canvas.clientWidth * devicePixelRatio));
-    if (!w || canvas.width === w) return;
-    canvas.width = w;
-    canvas.height = Math.round(w * 9 / 16);
-    ctx.setTransform(w / width, 0, 0, canvas.height / height, 0, 0);
-    if (ridge.classList.contains("paused")) draw(time);
+    const w=Math.min(1280,Math.round(canvas.clientWidth*devicePixelRatio));
+    if (!w) return;
+    canvas.width=mask.width=w;
+    canvas.height=mask.height=Math.round(w*9/16);
+    ctx.setTransform(w/768,0,0,canvas.height/432,0,0);
+    if (image.naturalWidth) {
+      const m=mask.getContext('2d');
+      m.drawImage(image,0,0,w,mask.height);
+      const pixels=m.getImageData(0,0,w,mask.height), d=pixels.data;
+      for (let i=0;i<d.length;i+=4) d[i+3]=Math.max(0,2*Math.max(d[i],d[i+1],d[i+2])-16);
+      m.putImageData(pixels,0,0);
+    }
+    draw(time);
+  }
+  function glow(x,y,rx,ry,color,opacity,slope=0) {
+    ctx.save();
+    ctx.transform(rx,0,ry*slope,ry,x,y);
+    const gradient=ctx.createRadialGradient(0,0,0,0,0,1);
+    gradient.addColorStop(0,color);
+    gradient.addColorStop(1,color+'00');
+    ctx.fillStyle=gradient;
+    ctx.globalAlpha=opacity;
+    ctx.fillRect(-1,-1,2,2);
+    ctx.restore();
   }
   function draw(t) {
-    ctx.clearRect(0, 0, width, height);
-    ctx.globalCompositeOperation = 'lighter';
-    const crest = .72 + .075 * sin(.81*t) + .1 * strength * (x-.72);
-    for (let i=0; i<=points; i++) {
-      const u = .17 + .85*i/points;
-      const bend = exp(-65*(u-crest)**2);
-      const touch = strength * exp(-85*(u-x)**2);
-      spine[i] = 1.28 - 1.02*u - .235*bend + .095*sin(11*u-1.6*t)
-        + .055*cos(18*u+1.23*t) + touch*(y-.46)*.43 + pulse*.09*sin(24*u-4*t);
-      twist[i] = .15*sin(10*u+1.44*t) + .082*cos(19*u-1.12*t) + .06*touch;
-      depth[i] = .12*cos(13*u-1.32*t) + .058*sin(21*u+1.53*t);
-    }
-    function strand(v) {
-      ctx.beginPath();
-      for (let i=0; i<=points; i++) {
-        const u = .17 + .85*i/points;
-        const h = spine[i] + v*twist[i] + v*v*depth[i];
-        ctx.lineTo(width*u, height*h);
+    ctx.clearRect(0,0,768,432);
+    const style=selector.value;
+    if (style==='Still') return;
+    ctx.save();
+    ctx.globalCompositeOperation='lighter';
+    if (style==='Reflex') {
+      const x=382+310*sin(.31*t+.15),y=403-.49*x;
+      glow(x,y,209,196,'#bafa46',.72);
+      glow(x,y,38,254,'#ffffff',.72,-.45);
+      glow(590+156*cos(t*.44),256,65,278,'#ffffff',.55,.55);
+      glow(494+101*sin(.36*t),184,176,81,'#bafa46',.4,-.75);
+      ctx.globalCompositeOperation='destination-in';
+      ctx.drawImage(mask,0,0,768,432);
+    } else if (style==='Aurora') {
+      for (let j=0;j<3;j++) {
+        const phase=.26*t+j*2.095;
+        ctx.strokeStyle=j===1?'#ffffff':'#bafa46';
+        ctx.lineWidth=5;
+        for (let k=0;k<36;k++) {
+          const v=k/36;
+          ctx.beginPath();
+          for (let x=0;x<=768;x+=6) {
+            const u=x/768;
+            ctx.lineTo(x,432*(.68-.34*u+.18*sin(5*u+phase)+.055*cos(9*u-phase*1.5)+v*(.16+.09*cos(4*u-phase))));
+          }
+          ctx.globalAlpha=.066*(1-v*v)**2;
+          ctx.stroke();
+        }
+      }
+    } else {
+      for (let i=0;i<76;i++) {
+        const z=.5+.5*cos(i*71),x=(i*323.7+23*sin(t*.16+i)+800)%800;
+        const y=451-((i*149+t*(2.4+6.7*z))%485);
+        const a=(.5+.5*sin(i*7.9+t*(.42+.2*z)))*Math.min(1,Math.max(0,Math.min(y,432-y)/52));
+        const r=1+z*1.6,color=i%3?'#bafa46':'#ffffff';
+        glow(x,y,6*r,6*r,color,.19*a);
+        glow(x,y,r,r,color,a);
       }
     }
-    const hot = .72 + .17*sin(t*1.29);
-    const color = ctx.createLinearGradient(0,0,width,0);
-    color.addColorStop(.31,'#000000');
-    color.addColorStop(.49,'#48680a');
-    color.addColorStop(hot,'#d7ff70');
-    color.addColorStop(.95,'#85bd19');
-    color.addColorStop(1,'#456c06');
-    ctx.strokeStyle = color;
-    // Broad soft light under the filaments, rendered at the same curve positions.
-    for (let i=0; i<5; i++) {
-      strand(.05*sin(t+i*.3));
-      ctx.lineWidth = 8 + i*i*9;
-      ctx.globalAlpha = .070 - i*.012;
-      ctx.stroke();
-    }
-    const count = compact.matches ? 32 : 54;
-    for (let i=0; i<=count; i++) {
-      const v = 2*i/count-1;
-      strand(v);
-      ctx.strokeStyle = v < -.38 ? '#d9e8ff' : color;
-      ctx.lineWidth = i===count/2 ? 2 : 1;
-      ctx.globalAlpha = (.086 + .65*exp(-52*v*v) + .18*exp(-12*(v+.59)**2))
-        * (1-v*v) * (.8+.18*cos(22*v+t)+pulse*.45);
-      ctx.stroke();
-    }
-    ctx.globalAlpha = 1;
+    ctx.restore();
   }
   function loop(now) {
-    // Limit drawing independently of display refresh rate.
-    const interval = 1000 / (compact.matches ? 24 : 30);
-    if (last && now-last < interval-1) {
-      frame = requestAnimationFrame(loop);
-      return;
+    if (!last || now-last>=15) {
+      if (last) time+=Math.min(.065,(now-last)/1000);
+      last=now;
+      draw(time);
     }
-    const dt = last ? Math.min((now-last)/1000,.065) : 0;
-    last = now;
-    const ease = 1-exp(-6*dt);
-    x += (aimX-x)*ease;
-    y += (aimY-y)*ease;
-    strength += (hover-strength)*ease;
-    pulse *= exp(-2*dt);
-    time += dt*(1+pulse);
-    draw(time);
-    frame = requestAnimationFrame(loop);
+    frame=requestAnimationFrame(loop);
   }
   function sync() {
     cancelAnimationFrame(frame);
-    last = 0;
-    pause.hidden = !motion.matches;
-    if (motion.matches && !ridge.classList.contains('paused') && visible && !document.hidden && !dialog.open) frame = requestAnimationFrame(loop);
+    last=0;
+    const still=selector.value==='Still';
+    pause.hidden=!motion.matches || still;
+    const stopped=still || pause.getAttribute('aria-label')==='play animation';
+    ridge.classList.toggle('paused',stopped);
+    if (motion.matches && !stopped && visible && !document.hidden && !dialog.open) frame=requestAnimationFrame(loop);
   }
-  hero.addEventListener('pointermove', e => {
-    if (!motion.matches || ridge.classList.contains("paused")) return;
-    const box = canvas.getBoundingClientRect();
-    aimX = (e.clientX-box.left)/box.width;
-    aimY = (e.clientY-box.top)/box.height;
-    hover = 1;
-  });
-  hero.addEventListener('pointerleave', () => { hover = 0; });
-  finish.addEventListener('click', e => { if (e.target.closest('[data-tone]')) pulse = 1; });
-  pause.onclick = () => {
-    const stopped = ridge.classList.toggle('paused');
-    pause.setAttribute('aria-label', stopped ? 'play animation' : 'pause animation');
-    pause.querySelector('path').setAttribute('d', stopped ? 'M4 2l10 6-10 6z' : 'M3 2h3v12H3zm7 0h3v12h-3z');
+  function setPaused(stopped) {
+    pause.setAttribute('aria-label',stopped?'play animation':'pause animation');
+    pause.querySelector('path').setAttribute('d',stopped?'M4 2l10 6-10 6z':'M3 2h3v12H3zm7 0h3v12h-3z');
     sync();
-  };
-  motion.addEventListener('change', sync);
-  document.addEventListener('visibilitychange', sync);
+  }
+  selector.onchange=()=>{ draw(time); setPaused(false); };
+  pause.onclick=()=>setPaused(!ridge.classList.contains('paused'));
+  motion.addEventListener('change',sync);
+  document.addEventListener('visibilitychange',sync);
   new MutationObserver(sync).observe(dialog,{attributes:true,attributeFilter:['open']});
   if ('IntersectionObserver' in window) {
-    new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; ridge.classList.toggle("offscreen", !visible); sync(); }).observe(hero);
+    new IntersectionObserver(([entry])=>{visible=entry.isIntersecting; sync();}).observe(hero);
   }
+  image.addEventListener('load',resize);
   window.addEventListener('resize',resize);
   resize();
   sync();
 }
-animateSilk(ridge.querySelector('.silk'));
+animateWallpaper(ridge.querySelector('.silk'));
 
 // Keep the player local until the visitor chooses to play.
 async function installationVideo() {
