@@ -5,7 +5,7 @@
 <p align="center">Bring your apps, files and settings to a Windows desktop inside GeForce NOW.</p>
 
 <p align="center">
-  <a href="https://github.com/mralanbourne/atelier/releases/latest/download/Atelier.exe"><strong>↓ Download Atelier.exe</strong></a>
+  <a href="https://updates.ruka.pw/mralanbourne/atelier/releases/latest/download/Atelier.exe"><strong>↓ Download Atelier.exe</strong></a>
   &nbsp; · &nbsp; <a href="https://atelier.foo.ng/#guide"><strong>▶ Watch the guide</strong></a>
   &nbsp; · &nbsp; <a href="https://atelier.foo.ng/#apps"><strong>Try the desktop</strong></a>
   &nbsp; · &nbsp; <a href="https://discord.gg/Tj7XdGaysG"><strong>Discord</strong></a>
